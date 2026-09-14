@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Auxiliar</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("promptaux-theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div class="bg-layer" aria-hidden="true">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="grid-noise"></div>
+  </div>
+
+  <section id="boot" class="boot" aria-live="polite">
+    <div class="boot-card">
+      <div class="boot-logo">
+        <img src="assets/logo-mark.png" alt="" width="56" height="56" class="logo-img" onerror="this.onerror=null;this.src='assets/logo.svg'" />
+      </div>
+      <h1 class="boot-title">Prompt Auxiliar</h1>
+      <p id="boot-status" class="boot-status">Preparando…</p>
+      <div class="boot-bar"><span id="boot-bar-fill"></span></div>
+    </div>
+  </section>
+
+  <div id="app" class="app hidden" hidden>
+    <aside class="sidebar">
+      <header class="brand">
+        <div class="brand-mark">
+          <img src="assets/logo-mark.png" alt="" width="40" height="40" class="logo-img" onerror="this.onerror=null;this.src='assets/logo.svg'" />
+        </div>
+        <div>
+          <strong class="brand-name">Prompt Auxiliar</strong>
+          <span id="brand-version" class="brand-version">v—</span>
+        </div>
+      </header>
+      <nav id="nav-categories" class="nav"></nav>
+      <footer class="sidebar-foot">
+        <button type="button" class="btn ghost sm" data-action="check-update" data-tooltip="Verificar se há nova versão disponível">
+          <svg class="btn-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M10 3v8m0 0-3-3m3 3 3-3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 14v1a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" stroke-linecap="round"/>
+          </svg>
+          <span class="btn-label">Verificar atualização</span>
+        </button>
+        <button type="button" class="btn ghost sm" data-action="folder" data-tooltip="Abrir C:\PromptAuxiliar (dados e logs)">
+          <svg class="btn-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M2 7a2 2 0 0 1 2-2h3.586a1 1 0 0 1 .707.293L9.5 6.5H16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Z" stroke-linejoin="round"/>
+          </svg>
+          Pasta de Dados / Logs
+        </button>
+        <button type="button" class="btn ghost sm btn-danger-ghost" data-action="uninstall" data-tooltip="Remover o Prompt Auxiliar deste PC">
+          <svg class="btn-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M4 6h12m-2 0V5a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v1m2 4v4m4-4v4M5 6l1 10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1l1-10" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Excluir Prompt Auxiliar
+        </button>
+        <a class="creditos" href="#" data-action="creditos">GitHub · Heyash</a>
+      </footer>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-copy">
+          <h2 id="page-title" class="page-title">Scripts</h2>
+          <p id="page-subtitle" class="page-subtitle">Scripts .bat do Prompt Auxiliar</p>
+        </div>
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="btn icon theme-toggle"
+            id="theme-toggle"
+            title="Usar modo claro"
+            aria-label="Alternar tema claro ou escuro"
+            aria-pressed="false"
+          >
+            <span class="ico theme-icon-sun" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+            </span>
+            <span class="ico theme-icon-moon hidden" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
+              </svg>
+            </span>
+          </button>
+          <label class="search">
+            <input id="search" type="search" placeholder="Buscar…" autocomplete="off" />
+          </label>
+        </div>
+      </header>
+
+      <section id="view-home" class="scripts-view">
+        <div id="scripts-toolbar" class="scripts-toolbar">
+          <div class="view-toggle" role="group" aria-label="Visualização dos scripts">
+            <button type="button" class="view-toggle-btn active" data-scripts-layout="grid" title="Grade">Grade</button>
+            <button type="button" class="view-toggle-btn" data-scripts-layout="list" title="Lista">Lista</button>
+          </div>
+        </div>
+        <div id="scripts-list-wrap" class="scripts-list-wrap">
+          <section id="actions-grid" class="grid scripts-container" aria-label="Lista de scripts"></section>
+        </div>
+      </section>
+
+      <section id="view-panel" class="panel-view hidden" hidden>
+        <div class="panel-toolbar">
+          <div class="panel-toolbar-actions">
+            <button type="button" class="btn ghost sm" id="panel-select-all">Marcar categoria</button>
+            <button type="button" class="btn ghost sm" id="panel-select-none">Desmarcar categoria</button>
+            <button type="button" class="btn ghost sm hidden" id="panel-select-installed" hidden>Selecionar instalados</button>
+            <button type="button" class="btn ghost sm" id="panel-save">Salvar seleção</button>
+            <button type="button" class="btn primary" id="panel-run">Executar selecionados</button>
+          </div>
+        </div>
+        <div class="panel-meta"><span id="panel-selected-count">0 selecionados</span></div>
+        <div class="panel-cats" id="panel-cats"></div>
+        <div class="panel-list-wrap"><div id="panel-list" class="panel-list"></div></div>
+      </section>
+
+      <section id="view-utils" class="utils-view hidden" hidden>
+        <div id="utils-toolbar" class="scripts-toolbar hidden">
+          <div class="view-toggle" role="group" aria-label="Visualização dos utilitários">
+            <button type="button" class="view-toggle-btn active" data-utils-layout="grid" title="Grade">Grade</button>
+            <button type="button" class="view-toggle-btn" data-utils-layout="list" title="Lista">Lista</button>
+          </div>
+        </div>
+        <div id="utils-list-wrap" class="scripts-list-wrap">
+          <div id="utils-container" class="grid scripts-container utils-container" aria-label="Utilitários disponíveis"></div>
+        </div>
+      </section>
+
+      <section id="view-tweaks" class="panel-view tweaks-view hidden" hidden>
+        <div class="panel-toolbar">
+          <div class="panel-toolbar-actions">
+            <button type="button" class="btn ghost sm" id="tweaks-select-all">Marcar todos</button>
+            <button type="button" class="btn ghost sm" id="tweaks-select-none">Desmarcar todos</button>
+            <button type="button" class="btn ghost sm" id="tweaks-detect-btn">Detectar estado</button>
+            <button type="button" class="btn primary" id="tweaks-apply-btn" disabled>Aplicar selecionados</button>
+          </div>
+        </div>
+        <div class="panel-meta"><span id="tweaks-selected-count">0 selecionados</span></div>
+        <div class="panel-cats" id="tweaks-cats"></div>
+        <div class="panel-list-wrap"><div id="tweaks-list" class="panel-list"></div></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast-root" class="toast-root"></div>
+
+  <dialog id="modal" class="modal">
+    <div class="modal-card">
+      <h3 id="modal-title">Confirmar</h3>
+      <p id="modal-body" class="modal-body"></p>
+      <footer class="modal-foot">
+        <button type="button" class="btn ghost" id="modal-cancel">Cancelar</button>
+        <button type="button" class="btn primary" id="modal-confirm">Confirmar</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog id="util-modal" class="modal util-modal">
+    <form method="dialog" class="modal-card util-modal-card">
+      <h3 id="util-modal-title">Download</h3>
+      <div class="util-form">
+        <label class="util-label" for="util-url">Link (URL)</label>
+        <input id="util-url" class="util-input" type="url" placeholder="https://..." autocomplete="off" required />
+
+        <label class="util-label" for="util-dest">Pasta de destino</label>
+        <div class="util-folder-row">
+          <input id="util-dest" class="util-input" type="text" placeholder="Clique em Procurar…" readonly required />
+          <button type="button" class="btn ghost sm" id="util-browse">Procurar</button>
+        </div>
+
+        <div id="util-mode-wrap" class="util-mode-wrap hidden">
+          <span class="util-label">Formato</span>
+          <div class="util-mode-options" role="radiogroup" aria-label="Formato do download">
+            <label class="util-radio"><input type="radio" name="util-mode" value="video" checked /> Vídeo (MP4)</label>
+            <label class="util-radio"><input type="radio" name="util-mode" value="audio" /> Somente áudio (MP3)</label>
+          </div>
+        </div>
+        <div id="util-playlist-wrap" class="util-playlist-wrap hidden">
+          <label class="util-check">
+            <input type="checkbox" id="util-playlist" checked />
+            Baixar playlist inteira (quando o link for uma playlist do YouTube)
+          </label>
+        </div>
+      </div>
+      <footer class="modal-foot util-modal-foot">
+        <button type="button" class="btn ghost util-sites-btn hidden" id="util-sites-btn">Sites suportados</button>
+        <div class="modal-foot-spacer" aria-hidden="true"></div>
+        <div class="modal-foot-actions">
+          <button type="button" class="btn ghost" id="util-cancel">Cancelar</button>
+          <button type="submit" class="btn primary" id="util-submit">Baixar</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog id="ytdlp-sites-modal" class="modal util-modal ytdlp-sites-modal">
+    <div class="modal-card util-modal-card ytdlp-sites-card">
+      <h3>Sites suportados</h3>
+      <p class="util-hint ytdlp-sites-note">Principais plataformas suportadas pelo yt-dlp — qualquer URL reconhecida funciona no download</p>
+      <p id="ytdlp-sites-count" class="ytdlp-sites-count" aria-live="polite"></p>
+      <input id="ytdlp-sites-filter" class="util-input hidden" type="search" placeholder="Filtrar sites…" autocomplete="off" />
+      <div id="ytdlp-sites-loading" class="ytdlp-sites-loading">Carregando…</div>
+      <ul id="ytdlp-sites-list" class="ytdlp-sites-list hidden" role="list"></ul>
+      <footer class="modal-foot">
+        <button type="button" class="btn primary" id="ytdlp-sites-close">Fechar</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog id="util-imagem-modal" class="modal util-modal">
+    <form method="dialog" class="modal-card util-modal-card">
+      <h3 id="util-imagem-modal-title">Converter imagem</h3>
+      <div class="util-form">
+        <label class="util-label" for="util-imagem-src">Arquivo de origem</label>
+        <div class="util-folder-row">
+          <input id="util-imagem-src" class="util-input" type="text" placeholder="Clique em Procurar…" readonly required />
+          <button type="button" class="btn ghost sm" id="util-imagem-browse-src">Procurar</button>
+        </div>
+
+        <label class="util-label" for="util-imagem-dest">Pasta de destino</label>
+        <div class="util-folder-row">
+          <input id="util-imagem-dest" class="util-input" type="text" placeholder="Clique em Procurar…" readonly required />
+          <button type="button" class="btn ghost sm" id="util-imagem-browse-dest">Procurar</button>
+        </div>
+
+        <label class="util-label" for="util-imagem-format">Converter para</label>
+        <select id="util-imagem-format" class="util-input util-select" required>
+          <option value="" disabled selected>Escolha o formato de saída…</option>
+          <option value="jpg">JPEG (.jpg) — fotos, boa compressão</option>
+          <option value="png">PNG (.png) — transparência, sem perda</option>
+          <option value="webp">WebP (.webp) — web moderna, compacto</option>
+          <option value="gif">GIF (.gif) — animações (1º quadro se estático)</option>
+          <option value="bmp">BMP (.bmp) — bitmap sem compressão</option>
+          <option value="tiff">TIFF (.tiff) — arquivamento e impressão</option>
+          <option value="pdf">PDF (.pdf) — documento a partir da imagem</option>
+          <option value="ico">ICO (.ico) — ícone Windows</option>
+          <option value="avif">AVIF (.avif) — web eficiente</option>
+        </select>
+
+        <label class="util-label" for="util-imagem-outname">Nome do arquivo de saída <span class="util-label-optional">(opcional)</span></label>
+        <input id="util-imagem-outname" class="util-input" type="text" placeholder="Ex.: MinhaFoto — sem extensão" autocomplete="off" />
+        <p id="util-imagem-hint" class="util-hint hidden" aria-live="polite"></p>
+      </div>
+      <footer class="modal-foot">
+        <button type="button" class="btn ghost" id="util-imagem-cancel">Cancelar</button>
+        <button type="submit" class="btn primary" id="util-imagem-submit">Converter</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog id="welcome" class="modal welcome">
+    <form method="dialog" class="modal-card">
+      <h3>Bem-vindo</h3>
+      <p class="modal-body">Pasta <code id="welcome-path">C:\PromptAuxiliar</code> pronta. Use os scripts ou os painéis Winget/Debloat.</p>
+      <footer class="modal-foot"><button type="submit" class="btn primary">Começar</button></footer>
+    </form>
+  </dialog>
+
+  <script src="js/theme.js"></script>
+  <script src="js/panels.js"></script>
+  <script src="js/tweaks.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
