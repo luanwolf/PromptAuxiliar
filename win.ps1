@@ -38,11 +38,30 @@ $InstallRoot = if ($env:PROMPTAUX_HOME) {
 
 function Write-PromptAuxBanner {
     Write-Host ''
-    Write-Host '  ============================================' -ForegroundColor DarkCyan
-    Write-Host '            PROMPT AUXILIAR' -ForegroundColor Cyan
-    Write-Host '       Utilitarios Windows / WebView2' -ForegroundColor Cyan
-    Write-Host '  ============================================' -ForegroundColor DarkCyan
+    Write-Host '  Prompt Auxiliar' -ForegroundColor Cyan
+    Write-Host '  Utilitarios Windows com WebView2' -ForegroundColor DarkGray
+    Write-Host '  https://github.com/luanwolf/PromptAuxiliar' -ForegroundColor DarkGray
     Write-Host ''
+}
+
+function Write-PromptAuxStep {
+    param([string]$Message)
+    Write-Host "  [*] $Message" -ForegroundColor DarkGray
+}
+
+function Write-PromptAuxOk {
+    param([string]$Message)
+    Write-Host "  [OK] $Message" -ForegroundColor Green
+}
+
+function Write-PromptAuxWarn {
+    param([string]$Message)
+    Write-Host "  [!] $Message" -ForegroundColor Yellow
+}
+
+function Write-PromptAuxError {
+    param([string]$Message)
+    Write-Host "  [X] $Message" -ForegroundColor Red
 }
 
 function Start-PromptAuxCountdownClose {
@@ -51,9 +70,9 @@ function Start-PromptAuxCountdownClose {
         [string]$Message = ''
     )
     Write-Host ''
-    if ($Message) { Write-Host $Message -ForegroundColor Green }
+    if ($Message) { Write-PromptAuxOk $Message }
     for ($i = $Seconds; $i -ge 1; $i--) {
-        Write-Host "  Fechando em ${i}s..." -ForegroundColor DarkGray
+        Write-PromptAuxStep "Fechando em ${i}s..."
         Start-Sleep -Seconds 1
     }
     Write-Host ''
@@ -159,13 +178,13 @@ function Find-PromptAuxPython {
 
 function Wait-PromptAuxPythonInstallation {
     $url = 'https://www.python.org/downloads/'
-    Write-Host '  [!] Python 3 não encontrado neste computador.' -ForegroundColor Yellow
-    Write-Host '  [*] Abrindo o site oficial do Python no navegador padrão...' -ForegroundColor DarkGray
+    Write-PromptAuxWarn 'Python 3 não encontrado neste computador.'
+    Write-PromptAuxStep 'Abrindo o site oficial do Python no navegador padrão...'
     try {
         Start-Process -FilePath $url | Out-Null
     } catch {
-        Write-Host "  [!] Não foi possível abrir o navegador automaticamente: $($_.Exception.Message)" -ForegroundColor Yellow
-        Write-Host "      Abra manualmente: $url" -ForegroundColor DarkGray
+        Write-PromptAuxWarn "Não foi possível abrir o navegador automaticamente: $($_.Exception.Message)"
+        Write-PromptAuxStep "Abra manualmente: $url"
     }
 
     while ($true) {
@@ -175,17 +194,17 @@ function Wait-PromptAuxPythonInstallation {
             throw 'Instalação cancelada. Instale o Python e execute o comando novamente.'
         }
         if ($answer -notmatch '^[SsYy]') {
-            Write-Host '  Responda S para continuar ou N para cancelar.' -ForegroundColor DarkYellow
+            Write-PromptAuxWarn 'Responda S para continuar ou N para cancelar.'
             continue
         }
 
         Update-PromptAuxPath
         $info = Find-PromptAuxPython
         if ($info) {
-            Write-Host "  [OK] Python detectado: $($info.Cmd)" -ForegroundColor Green
+            Write-PromptAuxOk "Python detectado: $($info.Cmd)"
             return $info
         }
-        Write-Host '  [!] Python ainda não foi detectado. Conclua a instalação e responda S novamente.' -ForegroundColor Yellow
+        Write-PromptAuxWarn 'Python ainda não foi detectado. Conclua a instalação e responda S novamente.'
     }
 }
 
@@ -739,9 +758,9 @@ function Invoke-PromptAuxiliarInstallOrUpdate {
     if ($moduleOk) {
         . $updateModule
         if ($missingInstall -or $Force) {
-            Write-Host '  Instalando Prompt Auxiliar...' -ForegroundColor Gray
+            Write-PromptAuxStep 'Instalando Prompt Auxiliar...'
         } else {
-            Write-Host "  Usando instalação em: $InstallRoot" -ForegroundColor DarkGray
+            Write-PromptAuxStep "Usando instalação em: $InstallRoot"
         }
         $updateResult = Update-PromptAuxiliarIfNewer -InstallRoot $InstallRoot -ScriptDir $ScriptDir -Force:$Force
         if ($updateResult -eq 'deferred') { $script:PromptAuxDeferredExit = $true }
@@ -749,22 +768,22 @@ function Invoke-PromptAuxiliarInstallOrUpdate {
     }
 
     if ($missingInstall -or $Force) {
-        Write-Host '  Instalando Prompt Auxiliar...' -ForegroundColor Gray
+        Write-PromptAuxStep 'Instalando Prompt Auxiliar...'
     } else {
-        Write-Host "  Usando instalação em: $InstallRoot" -ForegroundColor DarkGray
+        Write-PromptAuxStep "Usando instalação em: $InstallRoot"
     }
     $zipResult = Install-PromptAuxiliarSourceZip -Destination $InstallRoot -Owner $Owner -Name $Name -Branch $Branch -ScriptDir $ScriptDir
     if ($zipResult.Deferred) {
         $script:PromptAuxDeferredExit = $true
         return
     }
-    Write-Host "  Instalado em: $InstallRoot" -ForegroundColor Green
+    Write-PromptAuxOk "Instalado em: $InstallRoot"
 }
 
 function Install-PromptAuxiliarPythonDeps {
     param($PythonInfo, [string]$ProjectRoot)
 
-    Write-Host "  Instalando dependências Python..." -ForegroundColor DarkGray
+    Write-PromptAuxStep 'Instalando dependências Python...'
     $req = Join-Path $ProjectRoot 'requirements.txt'
     if (-not (Test-Path $req)) { throw "requirements.txt não encontrado em $ProjectRoot" }
 
@@ -835,7 +854,7 @@ function Start-PromptAuxiliarProcess {
 # --- Execução ---
 trap {
     Write-Host ''
-    Write-Host "ERRO: $($_.Exception.Message)" -ForegroundColor Red
+    Write-PromptAuxError $_.Exception.Message
     Start-PromptAuxCountdownClose
     exit 1
 }
@@ -845,7 +864,7 @@ Enable-PromptAuxiliarExecutionPolicy
 
 $forceUpdate = $Update -or ($env:PROMPTAUX_UPDATE -eq '1')
 if ($forceUpdate) {
-    Write-Host '  Aguardando o app encerrar...' -ForegroundColor DarkGray
+    Write-PromptAuxStep 'Aguardando o app encerrar...'
     $waitRoot = $InstallRoot.TrimEnd('\')
     $waitDeadline = (Get-Date).AddSeconds(30)
     do {
@@ -870,7 +889,7 @@ if (-not $forceUpdate -and (Test-Path -LiteralPath $mainPy)) {
     Install-PromptAuxiliarPythonDeps -PythonInfo $python -ProjectRoot $InstallRoot
     Write-PromptAuxiliarCmdLauncher -InstallRoot $InstallRoot
     Repair-PromptAuxDesktopShortcuts -InstallRoot $InstallRoot
-    Write-Host '  Abrindo interface...' -ForegroundColor Gray
+    Write-PromptAuxStep 'Abrindo interface...'
     Start-PromptAuxiliarProcess -PythonInfo $python -ProjectRoot $InstallRoot -ExtraArgs @()
     exit 0
 }
@@ -890,7 +909,7 @@ if ($script:PromptAuxDeferredExit) {
     exit 0
 }
 
-Write-Host '  Sincronizando scripts (.bat) e auxiliares PowerShell...' -ForegroundColor DarkGray
+Write-PromptAuxStep 'Sincronizando scripts (.bat) e auxiliares PowerShell...'
 $batSync = Sync-PromptAuxBatScriptsFromGitHub `
     -InstallRoot $InstallRoot `
     -Owner $RepoOwner `
@@ -906,12 +925,12 @@ Sync-PromptAuxEssentialScriptsFromGitHub `
 $uiBat = Join-Path $InstallRoot 'scripts\_ui.bat'
 if ($batSync.Fail -gt 0 -and $batSync.Ok -eq 0) {
     if (Test-PromptAuxRepoFilePresent -Path $uiBat) {
-        Write-Host '  Scripts .bat: usando copia local (download do GitHub indisponivel nesta execução).' -ForegroundColor DarkGray
+        Write-PromptAuxWarn 'Scripts .bat: usando copia local (download do GitHub indisponivel nesta execução).'
     } else {
-        Write-Host '  Aviso: nenhum script .bat disponível. Verifique internet ou faça push no GitHub.' -ForegroundColor DarkYellow
+        Write-PromptAuxWarn 'Nenhum script .bat disponível. Verifique internet ou faça push no GitHub.'
     }
 } elseif ($batSync.Fail -gt 0) {
-    Write-Host "  Scripts: $($batSync.Ok) atualizado(s), $($batSync.Fail) mantido(s) da instalação local." -ForegroundColor DarkGray
+    Write-PromptAuxStep "Scripts: $($batSync.Ok) atualizado(s), $($batSync.Fail) mantido(s) da instalação local."
 }
 
 $env:PROMPTAUX_HOME = $InstallRoot
@@ -925,13 +944,13 @@ if ($SetupOnly) {
     } finally {
         Pop-Location
     }
-    Write-Host '  Ambiente configurado (C:\PromptAuxiliar).' -ForegroundColor Green
+    Write-PromptAuxOk 'Ambiente configurado (C:\PromptAuxiliar).'
     return
 }
 
 Write-PromptAuxiliarCmdLauncher -InstallRoot $InstallRoot
-Write-Host '  Atualizando atalhos...' -ForegroundColor DarkGray
+Write-PromptAuxStep 'Atualizando atalhos...'
 Repair-PromptAuxDesktopShortcuts -InstallRoot $InstallRoot
 
-Write-Host '  Abrindo interface...' -ForegroundColor Gray
+Write-PromptAuxStep 'Abrindo interface...'
 Start-PromptAuxiliarProcess -PythonInfo $python -ProjectRoot $InstallRoot -ExtraArgs @()
