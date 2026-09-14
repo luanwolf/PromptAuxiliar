@@ -51,12 +51,17 @@ O `install.ps1` é salvo em **UTF-8 sem BOM** e baixa o `win.ps1` para `%TEMP%` 
 | Etapa | O que acontece |
 |-------|----------------|
 | 1. Download | Baixa o repositório para `%LOCALAPPDATA%\PromptAuxiliar` |
-| 2. Python | Procura qualquer **Python 3.x** disponível e prioriza a versão mais recente; se não existir, instala a versão atual via winget ou python.org |
+| 2. Python | Procura qualquer **Python 3.x** disponível; se não encontrar, abre o site oficial do Python e aguarda a confirmação da instalação no mesmo terminal |
 | 3. Dependências | Executa `pip install -r requirements.txt` |
 | 4. Pasta de dados | Prepara `C:\PromptAuxiliar` (softwares, registros, logs, seleções) |
 | 5. Política | Define **RemoteSigned** (usuário); gera `Iniciar-PromptAuxiliar.cmd` |
 | 6. Atalhos | Cria `Prompt Auxiliar vX.Y.Z.lnk` na Área de Trabalho e Menu Iniciar |
 | 7. Abrir app | Inicia a interface WebView2 |
+
+> **Python ausente:** o instalador não baixa nem instala Python automaticamente. Ele abre
+> [python.org/downloads](https://www.python.org/downloads/) no navegador padrão e pergunta
+> `Python foi instalado? [S/N]`. Responda `S` para continuar a detecção e a instalação ou
+> `N` para cancelar. Não é necessário executar o comando `irm` novamente.
 
 ---
 

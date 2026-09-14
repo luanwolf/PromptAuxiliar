@@ -74,8 +74,8 @@ function Test-PromptAuxPythonExe {
     if ($ExePath -like '*\WindowsApps\*') { return $null }
 
     try {
-        $v = & $ExePath -c "import sys; print(sys.version_info[0] -eq 3)" 2>$null
-        if ($v -eq 'True') { return @{ Cmd = $ExePath; Arg = @() } }
+        $v = (& $ExePath -c "import sys; print(sys.version_info[0])" 2>$null | Select-Object -Last 1).ToString().Trim()
+        if ($v -eq '3') { return @{ Cmd = $ExePath; Arg = @() } }
     } catch { <# alias da Store pode jogar excecao; ignorar #> }
     return $null
 }
@@ -84,10 +84,15 @@ function Test-PromptAuxPythonCmd {
     param([string]$Cmd)
 
     if ($Cmd -eq 'py') {
-        if (-not (Get-Command py -ErrorAction SilentlyContinue)) { return $null }
+        $launcher = Get-Command py -CommandType Application -ErrorAction SilentlyContinue
+        if (-not $launcher) {
+            $launcherPath = Join-Path $env:LOCALAPPDATA 'Programs\Python\Launcher\py.exe'
+            if (Test-Path -LiteralPath $launcherPath) { $launcher = @{ Source = $launcherPath } }
+        }
+        if (-not $launcher) { return $null }
         try {
-            $v = & py -3 -c "import sys; print(sys.version_info[0] -eq 3)" 2>$null
-            if ($v -eq 'True') { return @{ Cmd = 'py'; Arg = @('-3') } }
+            $v = (& $launcher.Source -3 -c "import sys; print(sys.version_info[0])" 2>$null | Select-Object -Last 1).ToString().Trim()
+            if ($v -eq '3') { return @{ Cmd = $launcher.Source; Arg = @('-3') } }
         } catch { }
         return $null
     }
@@ -105,16 +110,9 @@ function Find-PromptAuxPythonFromDisk {
     # Caminhos tipicos de instalação usuario (winget --scope user) e sistema
     $searchRoots = @(
         (Join-Path $env:LOCALAPPDATA 'Programs\Python')
-        (Join-Path $env:LOCALAPPDATA 'Programs\Python\Python312')
-        (Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311')
-        (Join-Path $env:LOCALAPPDATA 'Programs\Python\Python310')
-        (Join-Path $env:ProgramFiles  'Python312')
-        (Join-Path $env:ProgramFiles  'Python311')
-        (Join-Path $env:ProgramFiles  'Python310')
         (Join-Path $env:ProgramFiles  'Python')
-        'C:\Python312'
-        'C:\Python311'
-        'C:\Python310'
+        (Join-Path ${env:ProgramFiles(x86)} 'Python')
+        'C:\Python'
     ) | Where-Object { $_ -and (Test-Path $_) }
 
     foreach ($root in $searchRoots) {
@@ -130,139 +128,76 @@ function Find-PromptAuxPythonFromDisk {
     return $null
 }
 
+function Find-PromptAuxPythonFromRegistry {
+    $registryRoots = @(
+        'HKCU:\Software\Python\PythonCore',
+        'HKLM:\Software\Python\PythonCore',
+        'HKLM:\Software\WOW6432Node\Python\PythonCore'
+    )
+
+    foreach ($root in $registryRoots) {
+        Get-ChildItem -Path $root -ErrorAction SilentlyContinue | ForEach-Object {
+            $installPath = (Get-ItemProperty -Path $_.PSPath -Name InstallPath -ErrorAction SilentlyContinue).InstallPath
+            if ($installPath) {
+                $info = Test-PromptAuxPythonExe -ExePath (Join-Path $installPath 'python.exe')
+                if ($info) { return $info }
+            }
+        }
+    }
+    return $null
+}
+
 function Find-PromptAuxPython {
     foreach ($cmd in @('py', 'python')) {
         $info = Test-PromptAuxPythonCmd -Cmd $cmd
         if ($info) { return $info }
     }
+    $info = Find-PromptAuxPythonFromRegistry
+    if ($info) { return $info }
     return Find-PromptAuxPythonFromDisk
 }
 
-function Test-WingetInstallOk {
-    param([int]$ExitCode)
-
-    if ($ExitCode -eq 0) { return $true }
-    # Já instalado / nada a fazer (códigos comuns do winget)
-    $ok = @(-1978335189, -1978335135, -1978335212, 2316632107)
-    return $ExitCode -in $ok
-}
-
-function Invoke-WingetInstallPython {
-    param([string]$PackageId, [string]$Scope)
-
-    $args = @(
-        'install', '--id', $PackageId, '-e', '-h',
-        '--accept-package-agreements', '--accept-source-agreements',
-        '--scope', $Scope
-    )
-    Write-Host "  winget install $PackageId (escopo: $Scope)..." -ForegroundColor DarkGray
-    & winget @args
-    return (Test-WingetInstallOk -ExitCode $LASTEXITCODE)
-}
-
-function Install-PromptAuxPythonViaWinget {
-    $ids = @('Python.Python.3.14', 'Python.Python.3.13', 'Python.Python.3.12')
-    $scopes = @('user', 'machine')
-
-    foreach ($id in $ids) {
-        foreach ($scope in $scopes) {
-            try {
-                if (Invoke-WingetInstallPython -PackageId $id -Scope $scope) {
-                    return $true
-                }
-            } catch {
-                Write-Host "  winget falhou ($id / $scope): $($_.Exception.Message)" -ForegroundColor DarkYellow
-            }
-        }
-    }
-    return $false
-}
-
-function Install-PromptAuxPythonViaOfficial {
-    $ver = '3.14.0'
-    $url = "https://www.python.org/ftp/python/$ver/python-$ver-amd64.exe"
-    $installer = Join-Path $env:TEMP "python-$ver-amd64.exe"
-
-    Write-Host "  Baixando instalador oficial Python $ver..." -ForegroundColor DarkGray
+function Wait-PromptAuxPythonInstallation {
+    $url = 'https://www.python.org/downloads/'
+    Write-Host '  [!] Python 3 não encontrado neste computador.' -ForegroundColor Yellow
+    Write-Host '  [*] Abrindo o site oficial do Python no navegador padrão...' -ForegroundColor DarkGray
     try {
-        [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-        Invoke-WebRequest -Uri $url -OutFile $installer -UseBasicParsing -TimeoutSec 120
+        Start-Process -FilePath $url | Out-Null
     } catch {
-        throw "Não foi possivel baixar o instalador Python. Verifique a internet e tente novamente.`nURL: $url`nDetalhes: $($_.Exception.Message)"
+        Write-Host "  [!] Não foi possível abrir o navegador automaticamente: $($_.Exception.Message)" -ForegroundColor Yellow
+        Write-Host "      Abra manualmente: $url" -ForegroundColor DarkGray
     }
 
-    Write-Host '  Instalando Python (modo silencioso, adiciona ao PATH)...' -ForegroundColor DarkGray
-    $proc = Start-Process -FilePath $installer -ArgumentList @(
-        '/quiet',
-        'InstallAllUsers=0',
-        'PrependPath=1',
-        'Include_test=0',
-        'Include_launcher=1',
-        'SimpleInstall=1'
-    ) -Wait -PassThru
-
-    Remove-Item $installer -Force -ErrorAction SilentlyContinue
-
-    # Codigos conhecidos: 0=ok, 1638=versão mais recente ja instalada
-    if ($proc.ExitCode -ne 0 -and $proc.ExitCode -ne 1638) {
-        throw "Instalador Python retornou código $($proc.ExitCode). Tente instalar manualmente: https://www.python.org/downloads/"
-    }
-    return $true
-}
-
-function Install-PromptAuxDisableStoreAlias {
-    # Desabilita os aliases do Windows App Execution para python/python3
-    # para que chamadas a 'python' não abram a Microsoft Store
-    try {
-        $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\App Paths'
-        # Não mexer no registro neste passo; apenas avisar o usuario
-        Write-Host '  Aviso: aliases do Windows App Execution (python.exe -> Store) detectados.' -ForegroundColor Yellow
-        Write-Host '  Se Python não abrir apos instalar, desative em: Configurações > Aplicativos > Aliases de execução do aplicativo.' -ForegroundColor Yellow
-    } catch { }
-}
-
-function Install-PromptAuxPython {
-    Write-Host '  Python 3 não encontrado. Instalando a versão mais recente...' -ForegroundColor Yellow
-    Install-PromptAuxDisableStoreAlias
-
-    $wingetOk = $false
-    if (Get-Command winget -ErrorAction SilentlyContinue) {
-        Write-Host '  Tentando instalar via winget...' -ForegroundColor DarkGray
-        $wingetOk = Install-PromptAuxPythonViaWinget
-        if ($wingetOk) {
-            Write-Host '  Python instalado via winget.' -ForegroundColor Green
+    while ($true) {
+        Write-Host ''
+        $answer = Read-Host '  Python foi instalado? [S/N]'
+        if ($answer -match '^[Nn]') {
+            throw 'Instalação cancelada. Instale o Python e execute o comando novamente.'
         }
-    } else {
-        Write-Host '  winget não disponível neste PC.' -ForegroundColor DarkYellow
-    }
+        if ($answer -notmatch '^[SsYy]') {
+            Write-Host '  Responda S para continuar ou N para cancelar.' -ForegroundColor DarkYellow
+            continue
+        }
 
-    if (-not $wingetOk) {
-        Write-Host '  Usando instalador oficial python.org...' -ForegroundColor DarkYellow
-        Install-PromptAuxPythonViaOfficial | Out-Null
-        Write-Host '  Python instalado via python.org.' -ForegroundColor Green
+        Update-PromptAuxPath
+        $info = Find-PromptAuxPython
+        if ($info) {
+            Write-Host "  [OK] Python detectado: $($info.Cmd)" -ForegroundColor Green
+            return $info
+        }
+        Write-Host '  [!] Python ainda não foi detectado. Conclua a instalação e responda S novamente.' -ForegroundColor Yellow
     }
-
-    Start-Sleep -Seconds 4
-    Update-PromptAuxPath
-    Write-Host '  Verificando Python instalado...' -ForegroundColor Green
 }
 
 function Get-PromptAuxPython {
     $info = Find-PromptAuxPython
     if ($info) { return $info }
 
-    Install-PromptAuxPython
-    Update-PromptAuxPath
-
-    foreach ($i in 1..5) {
-        $info = Find-PromptAuxPython
-        if ($info) { return $info }
-        Start-Sleep -Seconds 2
-        Update-PromptAuxPath
-    }
+    $info = Wait-PromptAuxPythonInstallation
+    if ($info) { return $info }
 
     throw @"
-Nenhuma versão do Python 3 foi detectada apos a instalação.
+Nenhuma versão do Python 3 foi detectada após a confirmação da instalação.
 Possiveis causas:
   1. O alias do Windows App Execution ainda intercepta 'python'. Desative em:
      Configurações > Aplicativos > Aliases de execução do aplicativo
@@ -844,7 +779,17 @@ function Get-PromptAuxGuiPython {
     param($PythonInfo)
 
     if ($PythonInfo.Cmd -eq 'py') {
-        return @{ Cmd = 'py'; Arg = @('-3w') }
+        try {
+            $pythonExe = (& py @($PythonInfo.Arg + @('-c', 'import sys; print(sys.executable)')) 2>$null | Select-Object -Last 1).ToString().Trim()
+            if ($pythonExe -and (Test-Path -LiteralPath $pythonExe)) {
+                $pythonw = Join-Path (Split-Path -Parent $pythonExe) 'pythonw.exe'
+                if (Test-Path -LiteralPath $pythonw) {
+                    return @{ Cmd = $pythonw; Arg = @() }
+                }
+                return @{ Cmd = $pythonExe; Arg = @() }
+            }
+        } catch { }
+        return $PythonInfo
     }
 
     $pythonw = Join-Path (Split-Path -Parent $PythonInfo.Cmd) 'pythonw.exe'
@@ -870,7 +815,7 @@ function Start-PromptAuxiliarProcess {
         }
 
         $guiPython = Get-PromptAuxGuiPython -PythonInfo $PythonInfo
-        $runArgs = $guiPython.Arg + @($main)
+        $runArgs = $guiPython.Arg + @('"' + $main + '"')
         if ($ExtraArgs.Count -gt 0) {
             $runArgs += $ExtraArgs
         }
