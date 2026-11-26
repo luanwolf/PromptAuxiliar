@@ -2,25 +2,20 @@
   <img src="./web/assets/logo.png" alt="Prompt Auxiliar" width="320" />
 
   <p>
-    <img alt="Python" src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" />
-    <img alt="pywebview" src="https://img.shields.io/badge/pywebview-5+-1a1a2e?logo=python&logoColor=white" />
-    <img alt="WebView2" src="https://img.shields.io/badge/WebView2-Edge-0078D4?logo=microsoftedge&logoColor=white" />
-    <img alt="Winget" src="https://img.shields.io/badge/Winget-pacotes-2EA043?logo=windows&logoColor=white" />
-    <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1+-5391FE?logo=powershell&logoColor=white" />
-    <img alt="Versão" src="https://img.shields.io/badge/Versão-2.8.2-18B6A4" />
-  </p>
-
-  <p>
-    Utilitário Windows com interface <strong>WebView2</strong>: scripts <strong>.ps1</strong>,
-    painel <strong>Winget</strong>, painel <strong>Debloat</strong> e ajustes <strong>Tweaks Windows</strong>.
-    <br />
-    Python + pywebview + Winget — Windows 10 e 11.
+    <img alt="Python" src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <img alt="pywebview" src="https://img.shields.io/badge/pywebview-5+-1a1a2e?style=flat-square&logo=python&logoColor=white" />
+    <img alt="WebView2" src="https://img.shields.io/badge/WebView2-Edge-0078D4?style=flat-square&logo=microsoftedge&logoColor=white" />
+    <img alt="Winget" src="https://img.shields.io/badge/Winget-pacotes-2EA043?style=flat-square&logo=windows&logoColor=white" />
+    <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1+-5391FE?style=flat-square&logo=powershell&logoColor=white" />
+    <img alt="Versão" src="https://img.shields.io/badge/versão-2.8.2-18B6A4?style=flat-square" />
   </p>
 </div>
 
-## Visão geral
+Utilitário Windows com interface **WebView2**: scripts **.ps1**, painel **Winget**, **Debloat**, **Tweaks** e utilitários (yt-dlp, spotdl, ImageMagick). Python + pywebview — Windows 10 e 11.
 
-O **Prompt Auxiliar** centraliza tarefas comuns de manutenção e personalização do Windows:
+## O que tem
+
+O **Prompt Auxiliar** junta a manutenção do dia a dia num só lugar:
 
 - **Scripts PowerShell** com visual padronizado: banner, confirmação S/N, passos com status ✓/✗ e log ao final
 - **Painel Winget** — catálogo curado com busca, categorias e instalação em lote
