@@ -11,11 +11,11 @@
   </p>
 </div>
 
-Utilitário Windows com interface **WebView2**: scripts **.ps1**, painel **Winget**, **Debloat**, **Tweaks** e utilitários (yt-dlp, spotdl, ImageMagick). Python + pywebview — Windows 10 e 11.
+Utilitário Windows com interface WebView2: scripts `.ps1`, painel Winget, Debloat, Tweaks e utilitários (yt-dlp, spotdl, ImageMagick). Python + pywebview. Windows 10 e 11.
 
-## O que tem
+## Recursos
 
-O **Prompt Auxiliar** junta a manutenção do dia a dia num só lugar:
+O Prompt Auxiliar junta a manutenção do dia a dia num só lugar:
 
 - **Scripts PowerShell** com visual padronizado: banner, confirmação S/N, passos com status ✓/✗ e log ao final
 - **Painel Winget** — catálogo curado com busca, categorias e instalação em lote
