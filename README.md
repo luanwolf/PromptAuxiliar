@@ -200,6 +200,7 @@ C:\PromptAuxiliar\
 
 | Versão | Destaques |
 | --- | --- |
+| **2.9.1** | Botão **Excluir Prompt Auxiliar** volta a ficar vermelho; README com banner e prints |
 | **2.9.0** | Visual no estilo Windows 11, temas claro e escuro, ícone novo, textos reescritos e menu lateral sem ícones |
 | **2.8.2** | Corrige o bootstrap do IRM e prioriza o Python 3 mais recente |
 | **2.8.1** | `install.ps1` sem BOM, corrigindo o erro no `irm \| iex` |
