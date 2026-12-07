@@ -368,12 +368,12 @@ body[data-view="utils"] .nav-utils::after {
   background: var(--hover-bg);
 }
 
-.sidebar-foot .btn-danger-ghost,
+.sidebar-foot .btn.sm.btn-danger-ghost,
 .btn-danger-ghost {
   color: var(--danger-text);
 }
 
-.sidebar-foot .btn-danger-ghost:hover,
+.sidebar-foot .btn.sm.btn-danger-ghost:hover,
 .btn-danger-ghost:hover {
   color: var(--danger-text-hover);
   background: var(--danger-bg);
