@@ -17,869 +17,869 @@
       "id": "Google.Chrome",
       "nome": "Google Chrome",
       "categoria": "Navegadores",
-      "descricao": "Navegador web Google.",
-      "descricao_detalhada": "Navegador web da Google baseado em Chromium. Sincroniza favoritos, senhas e historico entre dispositivos. Suporta extensoes e e um dos navegadores mais usados no mundo."
+      "descricao": "Navegador do Google.",
+      "descricao_detalhada": "Navegador do Google. Sincroniza favoritos, senhas e histórico com a sua conta e aceita extensões."
     },
     {
       "id": "Mozilla.Firefox",
       "nome": "Mozilla Firefox",
       "categoria": "Navegadores",
-      "descricao": "Navegador Firefox.",
-      "descricao_detalhada": "Navegador independente com foco em privacidade e codigo aberto. Oferece bloqueio de rastreadores, sincronizacao de dados e amplo suporte a extensoes."
+      "descricao": "Navegador da Mozilla.",
+      "descricao_detalhada": "Navegador de código aberto da Mozilla. Bloqueia rastreadores e aceita muitas extensões."
     },
     {
       "id": "Brave.Brave",
       "nome": "Brave",
       "categoria": "Navegadores",
       "descricao": "Navegador com bloqueio de anúncios.",
-      "descricao_detalhada": "Navegador Chromium com bloqueio de anuncios e rastreadores integrado. Visa paginas mais rapidas e menos consumo de dados em navegacao diaria."
+      "descricao_detalhada": "Navegador baseado no Chromium que já bloqueia anúncios e rastreadores."
     },
     {
       "id": "Opera.OperaGX",
       "nome": "Opera GX",
       "categoria": "Navegadores",
       "descricao": "Navegador focado em jogos.",
-      "descricao_detalhada": "Navegador da Opera voltado a jogos e uso intenso no PC. Inclui limitador de recursos para CPU e RAM e integracoes com Twitch e mensageiros na barra lateral."
+      "descricao_detalhada": "Navegador da Opera voltado a jogos. Permite limitar o uso de CPU e RAM e tem Twitch e mensageiros na barra lateral."
     },
     {
       "id": "Vivaldi.Vivaldi",
       "nome": "Vivaldi",
       "categoria": "Navegadores",
       "descricao": "Navegador personalizável.",
-      "descricao_detalhada": "Navegador altamente personalizavel baseado em Chromium. Permite ajustar abas, atalhos, paineis e ferramentas integradas para quem quer controle fino da interface."
+      "descricao_detalhada": "Navegador baseado no Chromium em que dá para mudar quase tudo: abas, atalhos e painéis."
     },
     {
       "id": "Microsoft.Edge",
       "nome": "Microsoft Edge",
       "categoria": "Navegadores",
       "descricao": "Navegador Chromium da Microsoft.",
-      "descricao_detalhada": "Navegador padrao da Microsoft baseado em Chromium. Integra perfis, colecao, leitura em voz alta e recursos de produtividade. Remover do sistema pode afetar WebView2 e apps que dependem do motor do Edge."
+      "descricao_detalhada": "Navegador padrão do Windows, baseado no Chromium. Removê-lo pode quebrar o WebView2 e programas que dependem dele, inclusive este."
     },
     {
       "id": "LibreWolf.LibreWolf",
       "nome": "LibreWolf",
       "categoria": "Navegadores",
       "descricao": "Firefox focado em privacidade, sem telemetria.",
-      "descricao_detalhada": "Fork do Firefox orientado a privacidade, sem telemetria padrao. Bloqueia rastreadores de forma agressiva e e indicado para quem quer navegacao mais discreta."
+      "descricao_detalhada": "Versão do Firefox sem telemetria e com bloqueio de rastreadores ligado por padrão."
     },
     {
       "id": "Microsoft.PowerToys",
       "nome": "PowerToys",
       "categoria": "Produtividade",
-      "descricao": "Ferramentas extras oficiais da Microsoft.",
-      "descricao_detalhada": "Conjunto de utilitarios oficiais da Microsoft para Windows. Inclui FancyZones, renomeacao em lote, pre-visualizacao rapida de arquivos e atalhos extras para usuarios avancados."
+      "descricao": "Utilitários extras oficiais da Microsoft.",
+      "descricao_detalhada": "Utilitários extras da Microsoft: FancyZones, renomear em lote, seletor de cores, pré-visualização de arquivos e mais."
     },
     {
       "id": "Notepad++.Notepad++",
       "nome": "Notepad++",
       "categoria": "Produtividade",
       "descricao": "Editor de texto avançado.",
-      "descricao_detalhada": "Editor de texto e codigo leve para Windows. Destaca sintaxe em dezenas de linguagens, suporta abas, macros e plugins para edicao tecnica e logs."
+      "descricao_detalhada": "Editor de texto e código leve, com destaque de sintaxe, abas, macros e plugins. Ótimo para abrir logs."
     },
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
       "nome": "Adobe Acrobat Reader",
       "categoria": "Produtividade",
       "descricao": "Leitor de PDF da Adobe.",
-      "descricao_detalhada": "Leitor oficial da Adobe para arquivos PDF. Abre, imprime, assina e comenta documentos com recursos amplos. A versao Reader e gratuita e muito usada em empresas."
+      "descricao_detalhada": "Leitor de PDF da Adobe. Abre, imprime, assina e comenta documentos. A versão Reader é gratuita."
     },
     {
       "id": "Foxit.FoxitReader",
       "nome": "Foxit PDF Reader",
       "categoria": "Produtividade",
       "descricao": "Leitor de PDF rápido e leve.",
-      "descricao_detalhada": "Familia de ferramentas para criar, visualizar e gerenciar PDFs. O Foxit PDF Reader e a versao gratuita: leve, rapida e adequada para leitura diaria de documentos."
+      "descricao_detalhada": "Leitor de PDF gratuito e leve, mais rápido que o Adobe Reader para o dia a dia."
     },
     {
       "id": "PDFgear.PDFgear",
       "nome": "PDFgear",
       "categoria": "Produtividade",
       "descricao": "Editor e leitor de PDF gratuito.",
-      "descricao_detalhada": "Leitor e editor de PDF gratuito para Windows. Permite anotar, converter e editar paginas sem assinatura obrigatoria em tarefas basicas."
+      "descricao_detalhada": "Leitor e editor de PDF gratuito. Anota, converte e reorganiza páginas sem pedir assinatura."
     },
     {
       "id": "SumatraPDF.SumatraPDF",
       "nome": "Sumatra PDF",
       "categoria": "Produtividade",
       "descricao": "Leitor de PDF minimalista.",
-      "descricao_detalhada": "Leitor de PDF e ebooks extremamente leve e rapido. Interface minimalista, abre documentos quase instantaneamente e consome poucos recursos."
+      "descricao_detalhada": "Leitor de PDF e e-books muito leve. Abre quase na hora."
     },
     {
       "id": "TheDocumentFoundation.LibreOffice",
       "nome": "LibreOffice",
       "categoria": "Produtividade",
       "descricao": "Suíte office gratuita.",
-      "descricao_detalhada": "Suite office gratuita com Writer, Calc, Impress e Draw. Compativel com formatos Microsoft Office e serve como alternativa completa a pacotes pagos."
+      "descricao_detalhada": "Pacote office gratuito: Writer, Calc, Impress e Draw. Abre e salva arquivos do Microsoft Office."
     },
     {
       "id": "Notion.Notion",
       "nome": "Notion",
       "categoria": "Produtividade",
-      "descricao": "Notas e organização.",
-      "descricao_detalhada": "Workspace para notas, bases de dados e documentos colaborativos. Organiza projetos, wikis e tarefas em paginas flexiveis com sincronizacao na nuvem."
+      "descricao": "Notas, tarefas e wikis.",
+      "descricao_detalhada": "Notas, tarefas, wikis e bancos de dados em páginas, sincronizados na nuvem."
     },
     {
       "id": "Obsidian.Obsidian",
       "nome": "Obsidian",
       "categoria": "Produtividade",
       "descricao": "Notas em Markdown.",
-      "descricao_detalhada": "Aplicativo de notas em Markdown com links entre paginas. Ideal para segundo cerebro, estudo e documentacao pessoal com grafos de conhecimento."
+      "descricao_detalhada": "Notas em Markdown que ficam no seu PC, com links entre páginas e visualização em grafo."
     },
     {
       "id": "Microsoft.OneDrive",
       "nome": "OneDrive",
       "categoria": "Produtividade",
       "descricao": "Armazenamento em nuvem Microsoft.",
-      "descricao_detalhada": "Servico de armazenamento e sincronizacao de arquivos na nuvem da Microsoft. Integra pastas do Windows e backup de documentos. Remover do sistema desativa essa sincronizacao integrada e pode afetar backups automaticos."
+      "descricao_detalhada": "Nuvem da Microsoft, integrada às pastas do Windows. Se remover, a sincronização e o backup automático param."
     },
     {
       "id": "Espanso.Espanso",
       "nome": "Espanso",
       "categoria": "Produtividade",
       "descricao": "Atalhos de texto e expansão de snippets.",
-      "descricao_detalhada": "Ferramenta de expansao de texto multiplataforma. Substitui abreviacoes por trechos longos em qualquer aplicativo, util para respostas padrao e codigo repetitivo."
+      "descricao_detalhada": "Expansor de texto. Você digita uma abreviação e ele troca por um trecho maior, em qualquer programa."
     },
     {
       "id": "AppFlowy.AppFlowy",
       "nome": "AppFlowy",
       "categoria": "Produtividade",
       "descricao": "Workspace open-source estilo Notion.",
-      "descricao_detalhada": "Workspace open-source inspirado em Notion para notas e bases. Foca em privacidade e dados locais, com opcao de sincronizacao propria."
+      "descricao_detalhada": "Alternativa de código aberto ao Notion, para notas e tabelas. Os dados ficam no seu PC."
     },
     {
       "id": "Microsoft.VisualStudioCode",
       "nome": "Visual Studio Code",
       "categoria": "Desenvolvimento",
       "descricao": "Editor de código da Microsoft.",
-      "descricao_detalhada": "Editor de codigo leve da Microsoft com ecossistema enorme de extensoes. Suporta depuracao, Git integrado e praticamente todas as linguagens de programacao."
+      "descricao_detalhada": "Editor de código da Microsoft. Tem Git e depurador integrados e extensões para quase toda linguagem."
     },
     {
       "id": "VSCodium.VSCodium",
       "nome": "VSCodium",
       "categoria": "Desenvolvimento",
       "descricao": "VS Code sem telemetria da Microsoft.",
-      "descricao_detalhada": "Build do VS Code sem telemetria e marcas da Microsoft. Mesma base de extensoes e interface, voltado a quem prefere codigo aberto no editor."
+      "descricao_detalhada": "O VS Code sem telemetria e sem a marca da Microsoft. Mesmas extensões e mesma interface."
     },
     {
       "id": "Git.Git",
       "nome": "Git",
       "categoria": "Desenvolvimento",
       "descricao": "Controle de versão.",
-      "descricao_detalhada": "Sistema distribuido de controle de versao amplamente adotado. Registra historico de codigo, branches e merges; base para fluxos de trabalho em equipe e open source."
+      "descricao_detalhada": "Controle de versão. Guarda o histórico do código e permite trabalhar com branches e com outras pessoas."
     },
     {
       "id": "GitHub.GitHubDesktop",
       "nome": "GitHub Desktop",
       "categoria": "Desenvolvimento",
       "descricao": "Cliente Git com interface gráfica.",
-      "descricao_detalhada": "Cliente grafico do GitHub para repositorios Git. Facilita commits, pull requests e sincronizacao sem depender apenas da linha de comando."
+      "descricao_detalhada": "Cliente gráfico do GitHub para fazer commits, abrir pull requests e sincronizar repositórios sem usar a linha de comando."
     },
     {
       "id": "Python.Python.3.12",
       "nome": "Python 3.12",
       "categoria": "Desenvolvimento",
-      "descricao": "Linguagem Python.",
-      "descricao_detalhada": "Linguagem de programacao Python em versao 3.12. Usada em ciencia de dados, automacao, web e scripts; inclui interpretador e pip para pacotes."
+      "descricao": "Linguagem Python com pip.",
+      "descricao_detalhada": "Python 3.12 com pip. Usado para scripts, automação, web e ciência de dados."
     },
     {
       "id": "OpenJS.NodeJS.LTS",
       "nome": "Node.js LTS",
       "categoria": "Desenvolvimento",
       "descricao": "Runtime JavaScript.",
-      "descricao_detalhada": "Runtime JavaScript LTS para servidor e ferramentas de build. Executa npm, bundlers e backends em Node com suporte de longo prazo."
+      "descricao_detalhada": "Node.js na versão LTS. Roda JavaScript fora do navegador e vem com o npm."
     },
     {
       "id": "Docker.DockerDesktop",
       "nome": "Docker Desktop",
       "categoria": "Desenvolvimento",
-      "descricao": "Containers Docker.",
-      "descricao_detalhada": "Plataforma para criar e rodar containers no Windows. Isola aplicacoes e ambientes de desenvolvimento de forma reproduzivel entre maquinas."
+      "descricao": "Containers no Windows.",
+      "descricao_detalhada": "Cria e roda containers no Windows. Deixa o ambiente de desenvolvimento igual em qualquer máquina."
     },
     {
       "id": "Postman.Postman",
       "nome": "Postman",
       "categoria": "Desenvolvimento",
-      "descricao": "Cliente API REST.",
-      "descricao_detalhada": "Cliente para testar e documentar APIs HTTP. Envia requisicoes REST, organiza colecoes e automatiza testes de integracao."
+      "descricao": "Teste de APIs.",
+      "descricao_detalhada": "Testa e documenta APIs: monta requisições HTTP, salva coleções e roda testes."
     },
     {
       "id": "Microsoft.WindowsTerminal",
       "nome": "Windows Terminal",
       "categoria": "Desenvolvimento",
       "descricao": "Terminal moderno do Windows.",
-      "descricao_detalhada": "Terminal moderno do Windows com abas e temas. Agrupa PowerShell, CMD e outros shells em uma interface rapida e personalizavel."
+      "descricao_detalhada": "Terminal do Windows com abas. Reúne PowerShell, CMD e WSL numa janela só."
     },
     {
       "id": "Microsoft.OpenJDK.21",
       "nome": "OpenJDK 21",
       "categoria": "Desenvolvimento",
-      "descricao": "Java OpenJDK da Microsoft.",
-      "descricao_detalhada": "Distribuicao OpenJDK 21 mantida pela Microsoft. Runtime Java para aplicacoes e ferramentas que exigem JVM atualizada no Windows."
+      "descricao": "Java 21 (OpenJDK) da Microsoft.",
+      "descricao_detalhada": "Java 21 (OpenJDK) mantido pela Microsoft, para programas que precisam de Java."
     },
     {
       "id": "Rustlang.Rust.MSVC",
       "nome": "Rust (MSVC)",
       "categoria": "Desenvolvimento",
       "descricao": "Linguagem Rust.",
-      "descricao_detalhada": "Toolchain da linguagem Rust com toolchain MSVC. Compila programas seguros em memoria para sistemas e aplicacoes de alto desempenho."
+      "descricao_detalhada": "Linguagem Rust com o toolchain MSVC, para compilar no Windows."
     },
     {
       "id": "GoLang.Go",
       "nome": "Go",
       "categoria": "Desenvolvimento",
       "descricao": "Linguagem Go.",
-      "descricao_detalhada": "Linguagem Go da Google com compilador e ferramentas. Focada em simplicidade, concorrencia e binarios unicos para servicos e CLI."
+      "descricao_detalhada": "Linguagem Go, do Google, com compilador e ferramentas. Gera um único executável, bom para serviços e CLIs."
     },
     {
       "id": "JetBrains.Toolbox",
       "nome": "JetBrains Toolbox",
       "categoria": "Desenvolvimento",
       "descricao": "Gerenciador de IDEs JetBrains.",
-      "descricao_detalhada": "Gerenciador central de IDEs JetBrains. Instala, atualiza e abre IntelliJ, PyCharm, WebStorm e outros produtos da suite."
+      "descricao_detalhada": "Instala, atualiza e abre as IDEs da JetBrains: IntelliJ, PyCharm, WebStorm e outras."
     },
     {
       "id": "DBeaver.DBeaver.Community",
       "nome": "DBeaver",
       "categoria": "Desenvolvimento",
       "descricao": "Cliente universal de banco de dados.",
-      "descricao_detalhada": "Cliente universal gratuito para bancos de dados SQL e NoSQL. Edita consultas, visualiza esquemas e exporta dados de varios servidores."
+      "descricao_detalhada": "Cliente de banco de dados gratuito. Conecta em MySQL, PostgreSQL, SQLite e muitos outros."
     },
     {
       "id": "AutoHotkey.AutoHotkey",
       "nome": "AutoHotkey v2",
       "categoria": "Desenvolvimento",
       "descricao": "Automação de teclado e scripts no Windows.",
-      "descricao_detalhada": "Linguagem de automacao para Windows. Cria atalhos, macros de teclado e mouse e scripts que controlam janelas e aplicativos."
+      "descricao_detalhada": "Linguagem de automação para Windows. Cria atalhos, macros de teclado e mouse e scripts que controlam janelas."
     },
     {
       "id": "Neovim.Neovim",
       "nome": "Neovim",
       "categoria": "Desenvolvimento",
       "descricao": "Editor modal moderno.",
-      "descricao_detalhada": "Editor de texto modal derivado do Vim, extensivel em Lua. Muito usado no terminal com plugins para IDE leve e edicao rapida."
+      "descricao_detalhada": "Editor de texto no terminal derivado do Vim, configurável em Lua."
     },
     {
       "id": "Apache.NetBeans",
       "nome": "Apache NetBeans",
       "categoria": "Desenvolvimento",
       "descricao": "IDE para Java, PHP, HTML5 e outras linguagens.",
-      "descricao_detalhada": "IDE open-source para Java, PHP, HTML5 e outras stacks. Oferece depuracao, gerenciamento de projetos Maven/Gradle e suporte a aplicacoes enterprise."
+      "descricao_detalhada": "IDE gratuita para Java, PHP e HTML5. Tem depurador e suporte a projetos Maven e Gradle."
     },
     {
       "id": "Anysphere.Cursor",
       "nome": "Cursor",
       "categoria": "Inteligência artificial",
       "descricao": "Editor de código com IA integrada (baseado no VS Code).",
-      "descricao_detalhada": "Editor de codigo com IA integrada, baseado no VS Code. Oferece autocomplete inteligente, chat com o projeto e refatoracao assistida no fluxo de desenvolvimento."
+      "descricao_detalhada": "Editor de código baseado no VS Code, com IA embutida para completar, explicar e alterar código."
     },
     {
       "id": "Anthropic.Claude",
       "nome": "Claude",
       "categoria": "Inteligência artificial",
       "descricao": "Assistente de IA da Anthropic para desktop.",
-      "descricao_detalhada": "Aplicativo desktop do assistente Claude da Anthropic. Conversa com modelos de linguagem para redacao, analise e tarefas de conhecimento geral."
+      "descricao_detalhada": "App de desktop do Claude, assistente de IA da Anthropic."
     },
     {
       "id": "j178.ChatGPT",
       "nome": "ChatGPT",
       "categoria": "Inteligência artificial",
       "descricao": "Cliente desktop para ChatGPT (não oficial).",
-      "descricao_detalhada": "Cliente desktop nao oficial para acessar ChatGPT. Abre a interface de conversa em janela propria sem depender apenas do navegador."
+      "descricao_detalhada": "Cliente não oficial que abre o ChatGPT numa janela própria, fora do navegador."
     },
     {
       "id": "GitHub.Copilot",
       "nome": "GitHub Copilot CLI",
       "categoria": "Inteligência artificial",
-      "descricao": "Assistente de código no terminal via linha de comando.",
-      "descricao_detalhada": "Assistente de codigo da GitHub na linha de comando. Sugere comandos e explicacoes no terminal para acelerar tarefas de desenvolvimento."
+      "descricao": "Copilot na linha de comando.",
+      "descricao_detalhada": "Copilot no terminal. Sugere e explica comandos direto na linha de comando."
     },
     {
       "id": "ElementLabs.LMStudio",
       "nome": "LM Studio",
       "categoria": "Inteligência artificial",
       "descricao": "Baixa e executa modelos de linguagem localmente no PC.",
-      "descricao_detalhada": "Interface para baixar e executar modelos de linguagem localmente. Permite chat offline com LLMs escolhidos pelo usuario no proprio PC."
+      "descricao_detalhada": "Baixa e roda modelos de IA no próprio PC, com uma interface de chat. Funciona offline."
     },
     {
       "id": "Ollama.Ollama",
       "nome": "Ollama",
       "categoria": "Inteligência artificial",
-      "descricao": "Executa LLMs locais; ideal para uso via terminal ou integrações.",
-      "descricao_detalhada": "Executa modelos de linguagem localmente via linha de comando ou API. Baixa LLMs e roda inferencia sem depender so de servicos na nuvem."
+      "descricao": "Roda modelos de IA locais pelo terminal ou por API.",
+      "descricao_detalhada": "Roda modelos de IA no próprio PC, pelo terminal ou por API."
     },
     {
       "id": "VideoLAN.VLC",
       "nome": "VLC",
       "categoria": "Mídia e criatividade",
       "descricao": "Reprodutor multimídia.",
-      "descricao_detalhada": "Reprodutor multimidia universal gratuito. Abre praticamente qualquer formato de video e audio sem instalar codecs extras."
+      "descricao_detalhada": "Player gratuito que abre praticamente qualquer vídeo ou áudio sem instalar codecs."
     },
     {
       "id": "Spotify.Spotify",
       "nome": "Spotify",
       "categoria": "Mídia e criatividade",
       "descricao": "Streaming de música.",
-      "descricao_detalhada": "Servico de streaming de musica e podcasts. Reproduz playlists, descobre artistas e sincroniza biblioteca entre dispositivos com conta."
+      "descricao_detalhada": "Streaming de música e podcasts."
     },
     {
       "id": "OBSProject.OBSStudio",
       "nome": "OBS Studio",
       "categoria": "Mídia e criatividade",
       "descricao": "Gravação e transmissão.",
-      "descricao_detalhada": "Software gratuito de gravacao e transmissao ao vivo. Captura tela, cameras e audio para streams em Twitch, YouTube e reunioes."
+      "descricao_detalhada": "Gravação de tela e transmissão ao vivo. Junta tela, câmera e áudio para Twitch, YouTube e outros."
     },
     {
       "id": "GIMP.GIMP.3",
       "nome": "GIMP",
       "categoria": "Mídia e criatividade",
       "descricao": "Editor de imagens.",
-      "descricao_detalhada": "Editor de imagens raster gratuito e poderoso. Alternativa open-source ao Photoshop para retoque, camadas, mascaras e exportacao."
+      "descricao_detalhada": "Editor de imagens gratuito e de código aberto, com camadas e máscaras. A alternativa livre mais conhecida ao Photoshop."
     },
     {
       "id": "Audacity.Audacity",
       "nome": "Audacity",
       "categoria": "Mídia e criatividade",
       "descricao": "Editor de áudio.",
-      "descricao_detalhada": "Editor de audio multitrilha gratuito. Grava, corta, aplica efeitos e exporta podcasts e musicas com plugins disponiveis."
+      "descricao_detalhada": "Editor de áudio gratuito. Grava, corta, aplica efeitos e exporta em vários formatos."
     },
     {
       "id": "KDE.Krita",
       "nome": "Krita",
       "categoria": "Mídia e criatividade",
       "descricao": "Pintura digital.",
-      "descricao_detalhada": "Aplicativo de pintura digital e ilustracao. Pinceis avancados, mesas digitalizadoras e animacao leve para artistas e quadrinhos."
+      "descricao_detalhada": "Programa de pintura digital e ilustração, com muitos pincéis e suporte a mesa digitalizadora."
     },
     {
       "id": "Daum.PotPlayer",
       "nome": "PotPlayer",
       "categoria": "Mídia e criatividade",
       "descricao": "Reprodutor de vídeo popular.",
-      "descricao_detalhada": "Reprodutor de video para Windows muito popular na Asia. Suporta legendas avancadas, filtros e formatos variados com interface configuravel."
+      "descricao_detalhada": "Player de vídeo para Windows com muitas opções de legenda, filtros e formatos."
     },
     {
       "id": "HandBrake.HandBrake",
       "nome": "HandBrake",
       "categoria": "Mídia e criatividade",
       "descricao": "Conversor de vídeo.",
-      "descricao_detalhada": "Conversor de video open-source. Transcodifica DVDs e arquivos para H.264, H.265 e outros formatos com perfis predefinidos."
+      "descricao_detalhada": "Conversor de vídeo gratuito. Converte arquivos e DVDs para H.264, H.265 e outros formatos, com perfis prontos."
     },
     {
       "id": "ImageGlass.ImageGlass",
       "nome": "ImageGlass",
       "categoria": "Mídia e criatividade",
       "descricao": "Visualizador de imagens leve e rápido.",
-      "descricao_detalhada": "Visualizador de imagens leve e rapido. Navega por pastas, suporta formatos comuns e atalhos para quem abre muitas fotos no dia a dia."
+      "descricao_detalhada": "Visualizador de imagens leve. Abre rápido e passa de foto em foto pela pasta."
     },
     {
       "id": "ytmdesktop.ytmdesktop",
       "nome": "YouTube Music Desktop",
       "categoria": "Mídia e criatividade",
       "descricao": "Cliente desktop para YouTube Music.",
-      "descricao_detalhada": "Cliente desktop nao oficial para YouTube Music. Toca biblioteca e playlists em janela propria com atalhos de midia."
+      "descricao_detalhada": "Cliente não oficial do YouTube Music para desktop, com suporte às teclas de mídia."
     },
     {
       "id": "dotPDN.PaintDotNet",
       "nome": "Paint.NET",
       "categoria": "Mídia e criatividade",
       "descricao": "Editor de imagens gratuito com camadas e plugins.",
-      "descricao_detalhada": "Editor de imagens gratuito para Windows com camadas e plugins. Meio-termo entre Paint e GIMP para edicao rapida e efeitos."
+      "descricao_detalhada": "Editor de imagens gratuito com camadas e plugins. Mais completo que o Paint e mais simples que o GIMP."
     },
     {
       "id": "clsid2.mpc-hc",
       "nome": "MPC-HC",
       "categoria": "Mídia e criatividade",
-      "descricao": "Media Player Classic Home Cinema — reprodutor de vídeo leve.",
-      "descricao_detalhada": "Media Player Classic Home Cinema, reprodutor de video leve. Interface simples, baixo consumo e suporte a legendas e filtros DirectShow."
+      "descricao": "Media Player Classic Home Cinema, player de vídeo leve.",
+      "descricao_detalhada": "Media Player Classic Home Cinema. Player de vídeo leve e simples, com suporte a legendas."
     },
     {
       "id": "CodecGuide.K-LiteCodecPack.Standard",
       "nome": "K-Lite Codec Pack Standard",
       "categoria": "Mídia e criatividade",
       "descricao": "Pacote de codecs para reproduzir formatos de vídeo e áudio no Windows.",
-      "descricao_detalhada": "Pacote de codecs e filtros DirectShow para Windows. Permite reproduzir a maioria dos formatos de video e audio em players como MPC-HC."
+      "descricao_detalhada": "Pacote de codecs para Windows. Faz o MPC-HC e outros players abrirem quase qualquer formato de vídeo e áudio."
     },
     {
       "id": "7zip.7zip",
       "nome": "7-Zip",
       "categoria": "Utilitários",
       "descricao": "Compactador de arquivos.",
-      "descricao_detalhada": "Compactador open-source de arquivos. Abre e cria ZIP, 7z, RAR e muitos formatos com alta taxa de compressao e interface simples."
+      "descricao_detalhada": "Compactador gratuito e de código aberto. Abre e cria ZIP, 7z, RAR e vários outros formatos, com boa taxa de compressão."
     },
     {
       "id": "M2Team.NanaZip",
       "nome": "NanaZip",
       "categoria": "Utilitários",
       "descricao": "Compactador moderno (fork do 7-Zip).",
-      "descricao_detalhada": "Compactador moderno derivado do 7-Zip com interface atualizada. Integra-se ao Explorer e oferece compressao rapida no estilo Windows 11."
+      "descricao_detalhada": "Compactador baseado no 7-Zip, com visual do Windows 11 e integração ao menu do Explorer."
     },
     {
       "id": "RARLab.WinRAR",
       "nome": "WinRAR",
       "categoria": "Utilitários",
       "descricao": "Compactador RAR/ZIP.",
-      "descricao_detalhada": "Compactador comercial muito usado para RAR e ZIP. Cria arquivos divididos, criptografia e reparo; trial prolongado apos instalacao."
+      "descricao_detalhada": "Compactador de RAR e ZIP. É pago, mas o período de teste não expira."
     },
     {
       "id": "ShareX.ShareX",
       "nome": "ShareX",
       "categoria": "Utilitários",
       "descricao": "Capturas de tela avançadas.",
-      "descricao_detalhada": "Ferramenta avancada de captura de tela e gravacao. Anotacoes, upload automatico, OCR e dezenas de fluxos de trabalho configuraveis."
+      "descricao_detalhada": "Captura e grava a tela, com anotações, OCR e envio automático para vários serviços."
     },
     {
       "id": "Flameshot.Flameshot",
       "nome": "Flameshot",
       "categoria": "Utilitários",
       "descricao": "Captura de tela com anotações.",
-      "descricao_detalhada": "Captura de tela com editor integrado. Recorta regiao, desenha setas e texto e copia ou salva rapidamente."
+      "descricao_detalhada": "Captura de tela com editor: recorta, desenha setas e texto, e copia ou salva na hora."
     },
     {
       "id": "Skillbrains.Lightshot",
       "nome": "Lightshot",
       "categoria": "Utilitários",
       "descricao": "Captura e compartilhamento rápido de tela.",
-      "descricao_detalhada": "Captura de area da tela e compartilhamento rapido. Gera link ou salva imagem com edicao minima em poucos cliques."
+      "descricao_detalhada": "Captura uma área da tela e gera um link ou salva a imagem em poucos cliques."
     },
     {
       "id": "FilesCommunity.Files",
       "nome": "Files",
       "categoria": "Utilitários",
       "descricao": "Gerenciador de arquivos moderno.",
-      "descricao_detalhada": "Gerenciador de arquivos alternativo com design moderno. Abas, layout em colunas e integracao com nuvem alem do Explorer padrao."
+      "descricao_detalhada": "Gerenciador de arquivos alternativo ao Explorer, com abas, colunas e visual moderno."
     },
     {
       "id": "voidtools.Everything",
       "nome": "Everything",
       "categoria": "Utilitários",
       "descricao": "Busca instantânea de arquivos.",
-      "descricao_detalhada": "Busca instantanea de arquivos e pastas por nome no Windows. Indexa NTFS em segundos e filtra resultados enquanto voce digita."
+      "descricao_detalhada": "Busca arquivos e pastas pelo nome instantaneamente, enquanto você digita."
     },
     {
       "id": "AntibodySoftware.WizTree",
       "nome": "WizTree",
       "categoria": "Utilitários",
       "descricao": "Análise visual do uso de disco.",
-      "descricao_detalhada": "Analisa uso de disco com mapa visual de pastas. Mostra quais diretorios ocupam mais espaco para liberar armazenamento rapidamente."
+      "descricao_detalhada": "Mostra o que está ocupando espaço no disco, com um mapa visual das pastas. A varredura é bem rápida."
     },
     {
       "id": "CodeSector.TeraCopy",
       "nome": "TeraCopy",
       "categoria": "Utilitários",
       "descricao": "Cópia e movimentação de arquivos acelerada.",
-      "descricao_detalhada": "Acelera e gerencia copias grandes de arquivos. Fila de transferencias, verificacao e retomada em caso de erro no Explorer."
+      "descricao_detalhada": "Substitui a cópia do Explorer. Coloca as transferências em fila, confere os arquivos e retoma se der erro."
     },
     {
       "id": "Bitwarden.Bitwarden",
       "nome": "Bitwarden",
       "categoria": "Utilitários",
       "descricao": "Gerenciador de senhas.",
-      "descricao_detalhada": "Gerenciador de senhas open-source com cofre criptografado. Sincroniza logins entre dispositivos e preenche formularios com extensao."
+      "descricao_detalhada": "Gerenciador de senhas de código aberto. Sincroniza entre dispositivos e preenche logins pelo navegador."
     },
     {
       "id": "AgileBits.1Password",
       "nome": "1Password",
       "categoria": "Utilitários",
-      "descricao": "Gerenciador de senhas premium.",
-      "descricao_detalhada": "Gerenciador de senhas premium para familias e equipes. Armazena credenciais, cartoes e notas seguras com auditoria de seguranca."
+      "descricao": "Gerenciador de senhas pago.",
+      "descricao_detalhada": "Gerenciador de senhas pago. Guarda senhas, cartões e notas, e avisa quando alguma senha está fraca ou vazou."
     },
     {
       "id": "Proton.ProtonAuthenticator",
       "nome": "Proton Authenticator",
       "categoria": "Utilitários",
       "descricao": "Autenticação em dois fatores (2FA).",
-      "descricao_detalhada": "Aplicativo de autenticacao em dois fatores da Proton. Gera codigos TOTP para proteger contas em servicos online."
+      "descricao_detalhada": "Autenticador de dois fatores da Proton. Gera os códigos de 6 dígitos para entrar nas suas contas."
     },
     {
       "id": "Malwarebytes.Malwarebytes",
       "nome": "Malwarebytes",
       "categoria": "Utilitários",
       "descricao": "Proteção antimalware.",
-      "descricao_detalhada": "Ferramenta de protecao contra malware e ameacas. Escaneia e remove adware, ransomware e travas suspeitas alem do antivirus padrao."
+      "descricao_detalhada": "Antimalware. Encontra e remove adware, ransomware e programas suspeitos que o antivírus deixou passar."
     },
     {
       "id": "PuTTY.PuTTY",
       "nome": "PuTTY",
       "categoria": "Utilitários",
       "descricao": "Cliente SSH/Telnet.",
-      "descricao_detalhada": "Cliente SSH e Telnet classico para Windows. Conecta a servidores remotos, sessoes serial e tuneis para administracao de rede."
+      "descricao_detalhada": "Cliente SSH e Telnet clássico para acessar servidores remotos."
     },
     {
       "id": "WinSCP.WinSCP",
       "nome": "WinSCP",
       "categoria": "Utilitários",
       "descricao": "Cliente SFTP/SCP.",
-      "descricao_detalhada": "Cliente grafico para SFTP, SCP e FTP. Transfere arquivos entre PC e servidores com editor integrado e sessoes salvas."
+      "descricao_detalhada": "Transfere arquivos entre o PC e servidores por SFTP, SCP ou FTP."
     },
     {
       "id": "TeamViewer.TeamViewer",
       "nome": "TeamViewer",
       "categoria": "Utilitários",
       "descricao": "Acesso remoto.",
-      "descricao_detalhada": "Software de acesso remoto e suporte tecnico. Controla outro computador pela internet para manutencao e reunioes com tela compartilhada."
+      "descricao_detalhada": "Acesso remoto para controlar outro computador pela internet e dar suporte."
     },
     {
       "id": "AnyDesk.AnyDesk",
       "nome": "AnyDesk",
       "categoria": "Utilitários",
       "descricao": "Acesso remoto leve.",
-      "descricao_detalhada": "Acesso remoto leve entre computadores. Conexao rapida por ID para suporte e trabalho remoto com baixa latencia."
+      "descricao_detalhada": "Acesso remoto entre computadores. Basta trocar o ID para conectar e dar suporte."
     },
     {
       "id": "RustDesk.RustDesk",
       "nome": "RustDesk",
       "categoria": "Utilitários",
       "descricao": "Acesso remoto open-source.",
-      "descricao_detalhada": "Alternativa open-source a TeamViewer para desktop remoto. Pode ser auto-hospedado e nao exige conta comercial para uso basico."
+      "descricao_detalhada": "Acesso remoto de código aberto, parecido com o TeamViewer. Você pode usar seu próprio servidor."
     },
     {
       "id": "qBittorrent.qBittorrent",
       "nome": "qBittorrent",
       "categoria": "Utilitários",
       "descricao": "Cliente BitTorrent.",
-      "descricao_detalhada": "Cliente BitTorrent gratuito sem anuncios. Baixa torrents com busca integrada, filas e controle de banda."
+      "descricao_detalhada": "Cliente de torrent gratuito e sem anúncios, com busca integrada."
     },
     {
       "id": "Proton.ProtonVPN",
       "nome": "Proton VPN",
       "categoria": "Utilitários",
       "descricao": "VPN com plano gratuito.",
-      "descricao_detalhada": "Servico de VPN da Proton com plano gratuito limitado. Criptografa trafego e oculta IP para privacidade em redes publicas."
+      "descricao_detalhada": "VPN da Proton, com plano gratuito. Esconde seu IP e protege a conexão em redes públicas."
     },
     {
       "id": "Tailscale.Tailscale",
       "nome": "Tailscale",
       "categoria": "Utilitários",
       "descricao": "VPN mesh para rede privada.",
-      "descricao_detalhada": "VPN mesh baseada em WireGuard para rede privada. Conecta PCs e servidores como se estivessem na mesma LAN, sem abrir portas manualmente."
+      "descricao_detalhada": "Rede privada entre seus aparelhos, como se estivessem na mesma rede local, sem abrir portas no roteador."
     },
     {
       "id": "LocalSend.LocalSend",
       "nome": "LocalSend",
       "categoria": "Utilitários",
       "descricao": "Envio de arquivos na rede local.",
-      "descricao_detalhada": "Envia arquivos entre dispositivos na rede local sem nuvem. Funciona entre Windows, Android e outros com protocolo aberto."
+      "descricao_detalhada": "Envia arquivos entre PC e celular pela rede local, sem passar pela nuvem. Funciona no Windows, Android, iPhone e outros."
     },
     {
       "id": "CPUID.CPU-Z",
       "nome": "CPU-Z",
       "categoria": "Utilitários",
       "descricao": "Informações de CPU e hardware.",
-      "descricao_detalhada": "Exibe informacoes detalhadas do processador, placa-mae e memoria. Util para identificar hardware, clocks e revisao de CPU."
+      "descricao_detalhada": "Mostra detalhes do processador, placa-mãe e memória: modelo, clocks e revisão."
     },
     {
       "id": "REALiX.HWiNFO",
       "nome": "HWiNFO",
       "categoria": "Utilitários",
       "descricao": "Monitoramento de hardware.",
-      "descricao_detalhada": "Monitora sensores de hardware em tempo real. Temperaturas, voltagens, ventoinhas e relatórios completos para diagnostico de PC."
+      "descricao_detalhada": "Mostra todos os sensores do PC em tempo real: temperatura, voltagem e ventoinhas."
     },
     {
       "id": "RevoUninstaller.RevoUninstaller",
       "nome": "Revo Uninstaller",
       "categoria": "Utilitários",
-      "descricao": "Desinstalação profunda de programas.",
-      "descricao_detalhada": "Desinstalador que remove programas e residuos de registro. Varre restos deixados pelo desinstalador padrao do Windows."
+      "descricao": "Desinstala programas e remove as sobras.",
+      "descricao_detalhada": "Desinstala programas e depois procura as sobras no disco e no registro."
     },
     {
       "id": "Klocman.BulkCrapUninstaller",
       "nome": "Bulk Crap Uninstaller",
       "categoria": "Utilitários",
-      "descricao": "Desinstalador em lote para apps residuais.",
-      "descricao_detalhada": "Desinstalador em lote para apps de fabricante e bloatware. Localiza entradas ocultas e remove varios programas de uma vez."
+      "descricao": "Desinstala vários programas de uma vez.",
+      "descricao_detalhada": "Desinstala vários programas de uma vez, incluindo os da fabricante e os que não aparecem no Painel de Controle."
     },
     {
       "id": "Rufus.Rufus",
       "nome": "Rufus",
       "categoria": "Utilitários",
-      "descricao": "Criar pendrives bootáveis.",
-      "descricao_detalhada": "Cria pendrives bootaveis a partir de imagens ISO. Prepara instalacao de Windows ou Linux em midia USB de forma simples."
+      "descricao": "Cria pendrives de boot.",
+      "descricao_detalhada": "Cria pendrive de boot a partir de uma ISO, para instalar Windows ou Linux."
     },
     {
       "id": "BleachBit.BleachBit",
       "nome": "BleachBit",
       "categoria": "Utilitários",
       "descricao": "Limpeza de cache e arquivos temporários.",
-      "descricao_detalhada": "Limpa cache, cookies e arquivos temporarios do sistema e aplicativos. Libera espaco e reduz rastros locais de navegacao."
+      "descricao_detalhada": "Limpa cache, cookies e arquivos temporários do sistema e dos programas."
     },
     {
       "id": "QuickLook.QuickLook",
       "nome": "QuickLook",
       "categoria": "Utilitários",
       "descricao": "Pré-visualização de arquivos com barra de espaço.",
-      "descricao_detalhada": "Pre-visualiza arquivos ao pressionar a barra de espaco no Explorer. Suporta PDF, imagens, video e dezenas de formatos sem abrir o app completo."
+      "descricao_detalhada": "Pré-visualiza arquivos no Explorer ao apertar a barra de espaço, como no macOS."
     },
     {
       "id": "OPAutoClicker.OPAutoClicker",
       "nome": "OP Auto Clicker",
       "categoria": "Utilitários",
       "descricao": "Autoclicker com intervalo e atalhos configuráveis.",
-      "descricao_detalhada": "Autoclicker com intervalo e atalhos configuraveis. Repete cliques do mouse em jogos ou tarefas repetitivas quando permitido."
+      "descricao_detalhada": "Clica sozinho com o intervalo e o atalho que você definir."
     },
     {
       "id": "Rainmeter.Rainmeter",
       "nome": "Rainmeter",
       "categoria": "Personalização",
       "descricao": "Widgets e skins na área de trabalho.",
-      "descricao_detalhada": "Plataforma de skins e widgets na area de trabalho. Exibe relogio, sistema, clima e medidores customizaveis com temas da comunidade."
+      "descricao_detalhada": "Widgets na área de trabalho: relógio, uso do sistema, clima e skins feitas pela comunidade."
     },
     {
       "id": "AmN.yasb",
       "nome": "YASB",
       "categoria": "Personalização",
       "descricao": "Barra de status customizável (Yet Another Status Bar).",
-      "descricao_detalhada": "Barra de status customizavel para Windows (Yet Another Status Bar). Mostra CPU, rede, audio e modulos configuraveis no topo ou rodape."
+      "descricao_detalhada": "Barra de status personalizável (Yet Another Status Bar). Mostra CPU, rede, áudio e outros módulos no topo ou no rodapé da tela."
     },
     {
       "id": "RamenSoftware.Windhawk",
       "nome": "Windhawk",
       "categoria": "Personalização",
       "descricao": "Mods e tweaks para o shell do Windows.",
-      "descricao_detalhada": "Plataforma de mods para o shell do Windows. Aplica ajustes na barra de tarefas, Explorer e menus via modulos sem editar registro manualmente."
+      "descricao_detalhada": "Instala mods para a barra de tarefas, o Explorer e os menus do Windows, sem mexer no registro na mão."
     },
     {
       "id": "ArminOsaj.AutoDarkMode",
       "nome": "Auto Dark Mode",
       "categoria": "Personalização",
       "descricao": "Alterna tema claro/escuro automaticamente.",
-      "descricao_detalhada": "Alterna automaticamente entre tema claro e escuro do Windows. Segue horario do dia ou por do sol para conforto visual."
+      "descricao_detalhada": "Troca o Windows entre tema claro e escuro sozinho, por horário ou pelo nascer e pôr do sol."
     },
     {
       "id": "OpenRGB.OpenRGB",
       "nome": "OpenRGB",
       "categoria": "Personalização",
       "descricao": "Controle de iluminação RGB unificado.",
-      "descricao_detalhada": "Controla iluminacao RGB de varias marcas em um so app. Unifica perifericos e fans sem instalar um software por fabricante."
+      "descricao_detalhada": "Controla o RGB de várias marcas num programa só, sem instalar o software de cada fabricante."
     },
     {
       "id": "Sandboxie.Plus",
       "nome": "Sandboxie Plus",
       "categoria": "Sistema e hardware",
       "descricao": "Executa programas em sandbox isolada.",
-      "descricao_detalhada": "Executa programas em ambiente isolado (sandbox). Limita alteracoes no sistema ao testar software desconhecido ou navegacao arriscada."
+      "descricao_detalhada": "Roda programas isolados do sistema. Útil para testar algo que você não confia."
     },
     {
       "id": "BitSum.ProcessLasso",
       "nome": "Process Lasso",
       "categoria": "Sistema e hardware",
       "descricao": "Prioridade e afinidade de CPU para processos.",
-      "descricao_detalhada": "Gerencia prioridade e afinidade de CPU por processo. Evita que apps pesados monopolizem nucleos e melhora responsividade do sistema."
+      "descricao_detalhada": "Ajusta prioridade e núcleos de CPU por processo, para um programa pesado não travar o resto do sistema."
     },
     {
       "id": "TechPowerUp.GPU-Z",
       "nome": "GPU-Z",
       "categoria": "Sistema e hardware",
       "descricao": "Informações da placa de vídeo, BIOS, drivers e sensores.",
-      "descricao_detalhada": "Mostra informacoes da placa de video: modelo, BIOS, driver, clocks e sensores em tempo real. Referencia para overclockers e diagnostico de GPU."
+      "descricao_detalhada": "Mostra tudo sobre a placa de vídeo: modelo, BIOS, driver, clocks e sensores."
     },
     {
       "id": "Guru3D.Afterburner",
       "nome": "MSI Afterburner",
       "categoria": "Sistema e hardware",
       "descricao": "Overclock e monitoramento de GPU.",
-      "descricao_detalhada": "Ferramenta de overclock e monitoramento de GPU da MSI. Ajusta clocks, ventoinhas e exibe OSD com FPS e temperaturas em jogos."
+      "descricao_detalhada": "Overclock e monitoramento de placa de vídeo. Ajusta clocks e ventoinhas e mostra FPS e temperatura nos jogos."
     },
     {
       "id": "Wagnardsoft.DisplayDriverUninstaller",
       "nome": "DDU (Display Driver Uninstaller)",
       "categoria": "Sistema e hardware",
       "descricao": "Remove drivers de vídeo NVIDIA/AMD/Intel.",
-      "descricao_detalhada": "Remove completamente drivers de video NVIDIA, AMD ou Intel. Usado antes de reinstalar driver limpo para corrigir artefatos ou falhas."
+      "descricao_detalhada": "Remove por completo o driver de vídeo NVIDIA, AMD ou Intel, para reinstalar do zero quando o driver dá problema."
     },
     {
       "id": "CrystalDewWorld.CrystalDiskInfo",
       "nome": "CrystalDiskInfo",
       "categoria": "Sistema e hardware",
       "descricao": "Saúde e temperatura de discos (S.M.A.R.T.).",
-      "descricao_detalhada": "Monitora saude de discos via S.M.A.R.T. Alerta temperatura, horas de uso e setores problematicos em HDDs e SSDs."
+      "descricao_detalhada": "Mostra a saúde dos HDs e SSDs pelo S.M.A.R.T.: temperatura, horas de uso e setores com problema."
     },
     {
       "id": "CrystalDewWorld.CrystalDiskMark",
       "nome": "CrystalDiskMark",
       "categoria": "Sistema e hardware",
       "descricao": "Benchmark de leitura/gravação de discos.",
-      "descricao_detalhada": "Benchmark de leitura e gravacao de discos. Mede velocidade sequencial e aleatoria para comparar SSDs e pendrives."
+      "descricao_detalhada": "Mede a velocidade de leitura e gravação de discos e pendrives."
     },
     {
       "id": "Rem0o.FanControl",
       "nome": "FanControl",
       "categoria": "Sistema e hardware",
       "descricao": "Controle de ventoinhas da placa-mãe/GPU.",
-      "descricao_detalhada": "Controla curvas de ventoinhas da placa-mae e GPU. Ajusta rpm conforme temperatura para equilibrar ruido e refrigeracao."
+      "descricao_detalhada": "Controla as ventoinhas da placa-mãe e da placa de vídeo com curvas por temperatura."
     },
     {
       "id": "Piriform.Speccy",
       "nome": "Speccy",
       "categoria": "Sistema e hardware",
       "descricao": "Resumo detalhado do hardware do PC.",
-      "descricao_detalhada": "Resumo legivel de todo o hardware do PC. Lista CPU, RAM, placas e temperaturas em uma unica tela."
+      "descricao_detalhada": "Mostra num resumo todo o hardware do PC: CPU, RAM, placas e temperaturas."
     },
     {
       "id": "abbodi1406.vcredist",
       "nome": "Visual C++ Redistributable (All-in-One)",
       "categoria": "Runtimes e componentes",
-      "descricao": "Pacote AIO dos runtimes VC++ (2005–2022) via winget.",
-      "descricao_detalhada": "Pacote que instala varias versoes do Visual C++ Redistributable de uma vez. Necessario para muitos jogos e aplicativos compilados em C++ no Windows."
+      "descricao": "Todos os runtimes do Visual C++ (2005 a 2022) de uma vez.",
+      "descricao_detalhada": "Instala de uma vez todas as versões do Visual C++ Redistributable. Muitos jogos e programas precisam delas."
     },
     {
       "id": "Microsoft.DotNet.DesktopRuntime.8",
       "nome": ".NET Desktop Runtime 8",
       "categoria": "Runtimes e componentes",
       "descricao": "Runtime .NET para apps desktop.",
-      "descricao_detalhada": "Runtime .NET 8 para aplicativos desktop Windows. Bibliotecas exigidas por programas construidos em WPF e WinForms na versao atual."
+      "descricao_detalhada": ".NET 8 para programas de desktop feitos em WPF ou WinForms."
     },
     {
       "id": "Microsoft.DotNet.DesktopRuntime.6",
       "nome": ".NET Desktop Runtime 6",
       "categoria": "Runtimes e componentes",
       "descricao": "Runtime .NET LTS para apps legados.",
-      "descricao_detalhada": "Runtime .NET 6 LTS para apps desktop legados. Mantem compatibilidade com software que ainda nao migrou para .NET 8."
+      "descricao_detalhada": ".NET 6 para programas de desktop que ainda não foram atualizados para o .NET 8."
     },
     {
       "id": "Microsoft.DirectX",
       "nome": "DirectX End-User Runtime",
       "categoria": "Runtimes e componentes",
       "descricao": "Componentes DirectX para jogos antigos.",
-      "descricao_detalhada": "Instalador de componentes DirectX legados (junho 2010). Corrige erros de DLL ausente em jogos antigos que dependem de D3DX."
+      "descricao_detalhada": "Componentes antigos do DirectX (junho de 2010). Resolve erros de DLL faltando em jogos antigos."
     },
     {
       "id": "Oracle.JavaRuntimeEnvironment",
       "nome": "Java Runtime (JRE)",
       "categoria": "Runtimes e componentes",
       "descricao": "Runtime Java para apps que ainda dependem de JRE.",
-      "descricao_detalhada": "Java Runtime Environment para executar apps Java sem JDK completo. Ainda exigido por ferramentas e instaladores corporativos antigos."
+      "descricao_detalhada": "Java da Oracle (JRE), para programas antigos que ainda pedem Java instalado."
     },
     {
       "id": "Discord.Discord",
       "nome": "Discord",
       "categoria": "Comunicação",
       "descricao": "Chat e comunidades.",
-      "descricao_detalhada": "Plataforma de chat por voz e texto para comunidades e jogos. Servidores, canais e chamadas em grupo com compartilhamento de tela."
+      "descricao_detalhada": "Chat de voz e texto para comunidades e jogos, com servidores, canais e compartilhamento de tela."
     },
     {
       "id": "Zoom.Zoom",
       "nome": "Zoom",
       "categoria": "Comunicação",
       "descricao": "Videoconferência.",
-      "descricao_detalhada": "Aplicativo de videoconferencia para reunioes e webinars. Salas com video, chat e gravacao muito usadas em trabalho remoto."
+      "descricao_detalhada": "Videoconferência para reuniões e aulas."
     },
     {
       "id": "Telegram.TelegramDesktop",
       "nome": "Telegram Desktop",
       "categoria": "Comunicação",
       "descricao": "Cliente Telegram.",
-      "descricao_detalhada": "Cliente oficial do Telegram para PC. Mensagens, grupos, canais e arquivos sincronizados com o celular via nuvem."
+      "descricao_detalhada": "Telegram para PC, sincronizado com o celular pela nuvem."
     },
     {
       "id": "WhatsApp.WhatsApp",
       "nome": "WhatsApp",
       "categoria": "Comunicação",
       "descricao": "WhatsApp para desktop.",
-      "descricao_detalhada": "WhatsApp para desktop vinculado ao celular. Envia mensagens e arquivos pelo PC enquanto o telefone permanece conectado."
+      "descricao_detalhada": "WhatsApp para computador, ligado ao seu celular."
     },
     {
       "id": "SlackTechnologies.Slack",
       "nome": "Slack",
       "categoria": "Comunicação",
       "descricao": "Comunicação para equipes.",
-      "descricao_detalhada": "Comunicacao em equipe por canais e mensagens diretas. Integra bots e ferramentas de trabalho para empresas e projetos."
+      "descricao_detalhada": "Chat para equipes, com canais, mensagens diretas e integrações com outras ferramentas."
     },
     {
       "id": "Microsoft.Teams",
       "nome": "Microsoft Teams",
       "categoria": "Comunicação",
       "descricao": "Chat e reuniões Microsoft.",
-      "descricao_detalhada": "Plataforma de chat, chamadas e reunioes da Microsoft. Usada em empresas com Microsoft 365 para colaboracao e compartilhamento de arquivos."
+      "descricao_detalhada": "Chat, chamadas e reuniões da Microsoft, muito usado em empresas com Microsoft 365."
     },
     {
       "id": "Signal.Signal",
       "nome": "Signal",
       "categoria": "Comunicação",
       "descricao": "Mensagens com foco em privacidade.",
-      "descricao_detalhada": "Mensageiro com criptografia de ponta a ponta por padrao. Foco em privacidade para conversas e chamadas seguras."
+      "descricao_detalhada": "Mensageiro com criptografia de ponta a ponta em todas as conversas e chamadas."
     },
     {
       "id": "Skype.Skype",
       "nome": "Skype",
       "categoria": "Comunicação",
       "descricao": "Chamadas e mensagens Skype.",
-      "descricao_detalhada": "Servico de chamadas de voz e video e mensagens da Microsoft. Historico longo em comunicacao internacional e chamadas para telefones."
+      "descricao_detalhada": "Chamadas de voz e vídeo e mensagens da Microsoft."
     },
     {
       "id": "Valve.Steam",
       "nome": "Steam",
       "categoria": "Jogos",
       "descricao": "Loja e launcher de jogos.",
-      "descricao_detalhada": "Loja e launcher de jogos para PC da Valve. Compras, downloads, atualizacoes, nuvem de saves, Workshop e comunidade integrados."
+      "descricao_detalhada": "Loja e launcher de jogos da Valve, com saves na nuvem, Workshop e comunidade."
     },
     {
       "id": "EpicGames.EpicGamesLauncher",
       "nome": "Epic Games Launcher",
       "categoria": "Jogos",
       "descricao": "Loja Epic Games.",
-      "descricao_detalhada": "Launcher da Epic Games Store. Instala jogos gratuitos semanais, Fortnite e titulos exclusivos da loja."
+      "descricao_detalhada": "Launcher da Epic Games Store. Instala Fortnite, os exclusivos da loja e os jogos grátis da semana."
     },
     {
       "id": "Ubisoft.Connect",
       "nome": "Ubisoft Connect",
       "categoria": "Jogos",
       "descricao": "Launcher Ubisoft.",
-      "descricao_detalhada": "Launcher e servico online da Ubisoft. Ativa jogos Ubisoft, conquistas, amigos e sincronizacao de progresso."
+      "descricao_detalhada": "Launcher da Ubisoft. Necessário para os jogos da Ubisoft."
     },
     {
       "id": "ElectronicArts.EADesktop",
       "nome": "EA App",
       "categoria": "Jogos",
       "descricao": "Launcher Electronic Arts.",
-      "descricao_detalhada": "Launcher da Electronic Arts (EA App). Substitui Origin para biblioteca EA Play e titulos como FIFA e Battlefield."
+      "descricao_detalhada": "Launcher da EA (antigo Origin). Necessário para jogos da EA e para o EA Play."
     },
     {
       "id": "GOG.Galaxy",
       "nome": "GOG Galaxy",
       "categoria": "Jogos",
       "descricao": "Loja GOG.",
-      "descricao_detalhada": "Cliente da loja GOG sem DRM obrigatorio. Organiza biblioteca de jogos classicos e modernos sem launcher pesado."
+      "descricao_detalhada": "Cliente da loja GOG, onde os jogos vêm sem DRM. Também junta jogos de outras lojas."
     },
     {
       "id": "ItchIo.Itch",
       "nome": "itch.io",
       "categoria": "Jogos",
       "descricao": "Loja e launcher de jogos indie.",
-      "descricao_detalhada": "Loja e launcher focados em jogos indie e experimentais. Distribui demos, game jams e projetos de desenvolvedores independentes."
+      "descricao_detalhada": "Loja e launcher do itch.io, com jogos indie, demos e projetos de game jams."
     },
     {
       "id": "HydraLauncher.Hydra",
       "nome": "Hydra Launcher",
       "categoria": "Jogos",
       "descricao": "Launcher de jogos com biblioteca unificada.",
-      "descricao_detalhada": "Launcher que unifica bibliotecas de varias lojas em uma interface. Organiza jogos instalados de diferentes fontes em um so lugar."
+      "descricao_detalhada": "Launcher que reúne jogos de várias lojas numa biblioteca só."
     },
     {
       "id": "PrismLauncher.PrismLauncher",
       "nome": "Prism Launcher",
       "categoria": "Jogos",
       "descricao": "Launcher de Minecraft (fork do MultiMC).",
-      "descricao_detalhada": "Launcher open-source de Minecraft derivado do MultiMC. Gerencia instancias, mods e versoes Java com perfis separados."
+      "descricao_detalhada": "Launcher de Minecraft de código aberto. Cada instância tem seus mods e sua versão."
     },
     {
       "id": "Parsec.Parsec",
       "nome": "Parsec",
       "categoria": "Jogos",
-      "descricao": "Game streaming de baixa latência.",
-      "descricao_detalhada": "Streaming de jogos e desktop com baixa latencia. Joga em PC remoto ou compartilha maquina para co-op online."
+      "descricao": "Acesso remoto para jogar com baixa latência.",
+      "descricao_detalhada": "Acesso remoto com baixa latência, feito para jogar em outro PC ou jogar junto online."
     },
     {
       "id": "Playnite.Playnite",
       "nome": "Playnite",
       "categoria": "Jogos",
       "descricao": "Biblioteca unificada de jogos.",
-      "descricao_detalhada": "Biblioteca unificada que agrega jogos de Steam, Epic, GOG e outros. Inicia titulos e organiza capas em um catalogo so."
+      "descricao_detalhada": "Junta os jogos da Steam, Epic, GOG e outras lojas numa biblioteca só."
     },
     {
       "id": "HeroicGamesLauncher.HeroicGamesLauncher",
       "nome": "Heroic Games Launcher",
       "categoria": "Jogos",
       "descricao": "Launcher open-source para Epic/GOG/Amazon.",
-      "descricao_detalhada": "Launcher open-source para Epic Games, GOG e Amazon Games. Alternativa leve ao cliente oficial da Epic no Linux e Windows."
+      "descricao_detalhada": "Launcher de código aberto para jogos da Epic, GOG e Amazon. Mais leve que o launcher oficial da Epic."
     }
   ]
 }

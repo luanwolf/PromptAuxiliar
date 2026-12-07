@@ -11,7 +11,7 @@
     {
       "id": "taskbar_center",
       "label": "Centralizar ícones da barra de tarefas",
-      "descricao": "Centraliza os ícones da barra de tarefas (padrão Windows 11). Para mover à esquerda use 'Ícones à esquerda'.",
+      "descricao": "Deixa os ícones da barra de tarefas no centro, como vem no Windows 11.",
       "categoria": "taskbar",
       "detect": "((Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name TaskbarAl -EA 0).TaskbarAl -ne 0)",
       "apply": [
@@ -24,7 +24,7 @@
     {
       "id": "taskbar_left",
       "label": "Ícones à esquerda (estilo clássico)",
-      "descricao": "Move os ícones da barra de tarefas para a esquerda, estilo clássico (Win 10 / Win 11 classic).",
+      "descricao": "Alinha os ícones da barra de tarefas à esquerda, como no Windows 10.",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name TaskbarAl -EA 0).TaskbarAl -eq 0",
       "apply": [
@@ -37,7 +37,7 @@
     {
       "id": "taskbar_combine_never",
       "label": "Nunca combinar botões da barra de tarefas",
-      "descricao": "Mostra cada janela como um botão separado na barra de tarefas, sem agrupamento por aplicativo.",
+      "descricao": "Mostra cada janela como um botão separado, em vez de agrupar por programa.",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name TaskbarGlomLevel -EA 0).TaskbarGlomLevel -eq 2",
       "apply": [
@@ -50,7 +50,7 @@
     {
       "id": "taskbar_search_off",
       "label": "Ocultar caixa de pesquisa",
-      "descricao": "Remove a caixa de pesquisa da barra de tarefas (mantém atalho de teclado Win+S).",
+      "descricao": "Tira a caixa de pesquisa da barra de tarefas. O atalho Win+S continua funcionando.",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search' -Name SearchboxTaskbarMode -EA 0).SearchboxTaskbarMode -eq 0",
       "apply": [
@@ -63,7 +63,7 @@
     {
       "id": "taskbar_widgets_off",
       "label": "Remover botão Widgets",
-      "descricao": "Oculta o botão de Widgets (notícias e clima) da barra de tarefas (Win 11).",
+      "descricao": "Tira o botão de Widgets (notícias e clima) da barra de tarefas no Windows 11.",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name TaskbarDa -EA 0).TaskbarDa -eq 0",
       "apply": [
@@ -76,7 +76,7 @@
     {
       "id": "taskbar_taskview_off",
       "label": "Remover botão Task View",
-      "descricao": "Remove o botão de alternância entre áreas de trabalho virtuais da barra de tarefas.",
+      "descricao": "Tira o botão de áreas de trabalho virtuais da barra de tarefas.",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name ShowTaskViewButton -EA 0).ShowTaskViewButton -eq 0",
       "apply": [
@@ -89,7 +89,7 @@
     {
       "id": "taskbar_chat_off",
       "label": "Remover botão Chat (Teams)",
-      "descricao": "Oculta o botão de atalho do Microsoft Teams Chat da barra de tarefas (Win 11).",
+      "descricao": "Tira o botão do Chat do Teams da barra de tarefas no Windows 11.",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name TaskbarMn -EA 0).TaskbarMn -eq 0",
       "apply": [
@@ -102,7 +102,7 @@
     {
       "id": "taskbar_seconds",
       "label": "Mostrar segundos no relógio",
-      "descricao": "Exibe horas, minutos e segundos no relógio da barra de tarefas (Win 11 22H2+).",
+      "descricao": "Mostra os segundos no relógio da barra de tarefas (Windows 11 22H2 ou mais novo).",
       "categoria": "taskbar",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name ShowSecondsInSystemClock -EA 0).ShowSecondsInSystemClock -eq 1",
       "apply": [
@@ -115,7 +115,7 @@
     {
       "id": "bing_search_off",
       "label": "Desativar pesquisa Bing",
-      "descricao": "Remove resultados da internet (Bing) das pesquisas no Menu Iniciar.",
+      "descricao": "A pesquisa do Menu Iniciar deixa de mostrar resultados da internet.",
       "categoria": "startmenu",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search' -Name BingSearchEnabled -EA 0).BingSearchEnabled -eq 0",
       "apply": [
@@ -128,7 +128,7 @@
     {
       "id": "cortana_off",
       "label": "Desativar Cortana",
-      "descricao": "Desativa o assistente virtual Cortana nas pesquisas do Menu Iniciar.",
+      "descricao": "Desliga a Cortana na pesquisa do Menu Iniciar.",
       "categoria": "startmenu",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search' -Name CortanaConsent -EA 0).CortanaConsent -eq 0",
       "apply": [
@@ -140,8 +140,8 @@
     },
     {
       "id": "start_more_pins",
-      "label": "Mais pins, menos recomendações",
-      "descricao": "Aumenta a área de pins reduzindo a seção de recomendações no Menu Iniciar (Win 11).",
+      "label": "Mais fixados, menos recomendações",
+      "descricao": "Aumenta o espaço dos apps fixados e diminui o de recomendações no Menu Iniciar (Windows 11).",
       "categoria": "startmenu",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name Start_Layout -EA 0).Start_Layout -eq 1",
       "apply": [
@@ -154,7 +154,7 @@
     {
       "id": "start_recent_apps_off",
       "label": "Ocultar apps recentes no Menu Iniciar",
-      "descricao": "Remove a lista de aplicativos adicionados e usados recentemente do Menu Iniciar.",
+      "descricao": "Esconde os apps instalados e usados recentemente no Menu Iniciar.",
       "categoria": "startmenu",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name Start_TrackProgs -EA 0).Start_TrackProgs -eq 0",
       "apply": [
@@ -167,7 +167,7 @@
     {
       "id": "start_recent_docs_off",
       "label": "Ocultar arquivos recentes no Menu Iniciar",
-      "descricao": "Remove itens abertos recentemente do Menu Iniciar, Barra de Tarefas e Jump Lists.",
+      "descricao": "Esconde os arquivos abertos recentemente no Menu Iniciar, na barra de tarefas e nas Jump Lists.",
       "categoria": "startmenu",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name Start_TrackDocs -EA 0).Start_TrackDocs -eq 0",
       "apply": [
@@ -180,7 +180,7 @@
     {
       "id": "show_file_ext",
       "label": "Mostrar extensões de arquivo",
-      "descricao": "Exibe a extensão dos arquivos (.txt, .exe, .docx...) no Explorador de Arquivos.",
+      "descricao": "Mostra a extensão dos arquivos (.txt, .exe, .docx) no Explorador.",
       "categoria": "explorer",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name HideFileExt -EA 0).HideFileExt -eq 0",
       "apply": [
@@ -193,7 +193,7 @@
     {
       "id": "show_hidden_files",
       "label": "Mostrar arquivos ocultos",
-      "descricao": "Exibe arquivos e pastas marcados como ocultos no Explorador de Arquivos.",
+      "descricao": "Mostra arquivos e pastas ocultos no Explorador.",
       "categoria": "explorer",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name Hidden -EA 0).Hidden -eq 1",
       "apply": [
@@ -205,8 +205,8 @@
     },
     {
       "id": "compact_view",
-      "label": "Vista compacta no Explorador",
-      "descricao": "Reduz o espaçamento entre itens no Explorador de Arquivos, similar ao estilo Windows 10.",
+      "label": "Modo compacto no Explorador",
+      "descricao": "Diminui o espaço entre os itens do Explorador, como era no Windows 10.",
       "categoria": "explorer",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name UseCompactMode -EA 0).UseCompactMode -eq 1",
       "apply": [
@@ -218,8 +218,8 @@
     },
     {
       "id": "explorer_this_pc",
-      "label": "Abrir explorador em 'Este PC'",
-      "descricao": "O Explorador de Arquivos abre mostrando 'Este PC' em vez de 'Acesso Rápido'.",
+      "label": "Abrir o Explorador em 'Este PC'",
+      "descricao": "O Explorador abre em 'Este PC' em vez de 'Acesso Rápido'.",
       "categoria": "explorer",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name LaunchTo -EA 0).LaunchTo -eq 1",
       "apply": [
@@ -232,7 +232,7 @@
     {
       "id": "show_full_path",
       "label": "Caminho completo na barra de título",
-      "descricao": "Exibe o caminho completo da pasta atual na barra de título do Explorador.",
+      "descricao": "Mostra o caminho completo da pasta na barra de título do Explorador.",
       "categoria": "explorer",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\CabinetState' -Name FullPath -EA 0).FullPath -eq 1",
       "apply": [
@@ -245,7 +245,7 @@
     {
       "id": "disable_thumbnails",
       "label": "Desativar miniaturas (usar ícones)",
-      "descricao": "Substitui miniaturas de imagens/vídeos por ícones genéricos. Útil em pastas com muitos arquivos.",
+      "descricao": "Mostra ícones em vez de miniaturas de fotos e vídeos. Deixa pastas com muitos arquivos mais rápidas.",
       "categoria": "explorer",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name IconsOnly -EA 0).IconsOnly -eq 1",
       "apply": [
@@ -258,7 +258,7 @@
     {
       "id": "ads_off",
       "label": "Desativar anúncios personalizados",
-      "descricao": "Desativa o uso do ID de publicidade do Windows para personalizar anúncios em apps.",
+      "descricao": "Desliga o ID de publicidade que os apps usam para mostrar anúncios personalizados.",
       "categoria": "privacidade",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo' -Name Enabled -EA 0).Enabled -eq 0",
       "apply": [
@@ -271,7 +271,7 @@
     {
       "id": "tips_off",
       "label": "Desativar dicas e sugestões da Microsoft",
-      "descricao": "Remove sugestões de apps, anúncios de serviços Microsoft e dicas no Menu Iniciar.",
+      "descricao": "Tira as sugestões de apps, propagandas de serviços Microsoft e dicas do Menu Iniciar.",
       "categoria": "privacidade",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager' -Name SystemPaneSuggestionsEnabled -EA 0).SystemPaneSuggestionsEnabled -eq 0",
       "apply": [
@@ -289,7 +289,7 @@
     {
       "id": "location_off",
       "label": "Desativar rastreamento de localização",
-      "descricao": "Desativa o serviço de localização do Windows para todos os aplicativos. Requer admin.",
+      "descricao": "Desliga a localização do Windows para todos os apps. Precisa de administrador.",
       "categoria": "privacidade",
       "detect": "(Get-ItemProperty 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location' -Name Value -EA 0).Value -eq 'Deny'",
       "apply": [
@@ -302,7 +302,7 @@
     {
       "id": "clipboard_history_off",
       "label": "Desativar histórico da área de transferência",
-      "descricao": "Desativa o histórico de cópias (Win+V) e o envio de dados da área de transferência para a Microsoft.",
+      "descricao": "Desliga o histórico de cópias (Win+V) e a sincronização da área de transferência com a Microsoft.",
       "categoria": "privacidade",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Clipboard' -Name EnableClipboardHistory -EA 0).EnableClipboardHistory -eq 0",
       "apply": [
@@ -315,7 +315,7 @@
     {
       "id": "activity_history_off",
       "label": "Desativar Histórico de Atividades",
-      "descricao": "Impede o Windows de registrar apps e arquivos acessados recentemente. Requer admin.",
+      "descricao": "O Windows para de registrar os apps e arquivos que você usou. Precisa de administrador.",
       "categoria": "privacidade",
       "detect": "(Get-ItemProperty 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System' -Name EnableActivityFeed -EA 0).EnableActivityFeed -eq 0",
       "apply": [
@@ -328,7 +328,7 @@
     {
       "id": "feedback_off",
       "label": "Desativar telemetria (diagnósticos)",
-      "descricao": "Reduz ao mínimo o envio de dados de diagnóstico e uso para a Microsoft. Requer admin.",
+      "descricao": "Reduz ao mínimo os dados de diagnóstico enviados à Microsoft. Precisa de administrador.",
       "categoria": "privacidade",
       "detect": "(Get-ItemProperty 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection' -Name AllowTelemetry -EA 0).AllowTelemetry -eq 0",
       "apply": [
@@ -341,7 +341,7 @@
     {
       "id": "mouse_accel_off",
       "label": "Desativar aceleração do mouse",
-      "descricao": "Remove a 'Precisão do Ponteiro' (aceleração). O movimento fica proporcional ao deslocamento físico.",
+      "descricao": "Desliga a 'Precisão do ponteiro'. O cursor passa a andar na mesma proporção que o mouse.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKCU:\\Control Panel\\Mouse' -Name MouseSpeed -EA 0).MouseSpeed -eq '0'",
       "apply": [
@@ -353,8 +353,8 @@
     },
     {
       "id": "game_mode_on",
-      "label": "Ativar Modo Jogo (Game Mode)",
-      "descricao": "Prioriza CPU/GPU para jogos, desativando tarefas em background durante sessões de gaming.",
+      "label": "Ativar Modo de Jogo",
+      "descricao": "Liga o Modo de Jogo, que dá prioridade ao jogo e segura tarefas em segundo plano.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\GameBar' -Name AutoGameModeEnabled -EA 0).AutoGameModeEnabled -eq 1",
       "apply": [
@@ -366,8 +366,8 @@
     },
     {
       "id": "gpu_hw_scheduling",
-      "label": "GPU Hardware Accelerated Scheduling",
-      "descricao": "Delega o agendamento da GPU ao hardware, reduzindo latência e melhorando frames em jogos. Requer admin + reinicialização.",
+      "label": "Agendamento de GPU por hardware",
+      "descricao": "Passa o agendamento da GPU para a própria placa de vídeo. Pode reduzir a latência em jogos. Precisa de administrador e reiniciar.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers' -Name HwSchMode -EA 0).HwSchMode -eq 2",
       "apply": [
@@ -379,8 +379,8 @@
     },
     {
       "id": "disable_fast_startup",
-      "label": "Desativar Inicialização Rápida (Fast Boot)",
-      "descricao": "Garante desligamento completo do PC. Resolve bugs de hardware e conflitos após ligar. Requer admin.",
+      "label": "Desativar Inicialização Rápida",
+      "descricao": "O PC desliga por completo em vez de hibernar parcialmente. Ajuda quando algum dispositivo não volta bem ao ligar. Precisa de administrador.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power' -Name HiberbootEnabled -EA 0).HiberbootEnabled -eq 0",
       "apply": [
@@ -393,7 +393,7 @@
     {
       "id": "disable_startup_delay",
       "label": "Remover atraso de apps na inicialização",
-      "descricao": "Remove o delay de ~10s que o Windows aplica antes de iniciar apps da pasta Startup.",
+      "descricao": "Tira a espera de uns 10 segundos que o Windows faz antes de abrir os apps da inicialização.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize' -Name StartupDelayInMSec -EA 0).StartupDelayInMSec -eq 0",
       "apply": [
@@ -405,8 +405,8 @@
     },
     {
       "id": "visual_effects_min",
-      "label": "Minimizar efeitos visuais (máx. performance)",
-      "descricao": "Ajusta o Windows para máxima performance desativando animações e efeitos desnecessários.",
+      "label": "Desligar efeitos visuais",
+      "descricao": "Desliga animações e efeitos visuais do Windows para priorizar desempenho.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VisualEffects' -Name VisualFXSetting -EA 0).VisualFXSetting -eq 2",
       "apply": [
@@ -420,8 +420,8 @@
     },
     {
       "id": "high_perf_plan",
-      "label": "Plano de energia: Alta Performance",
-      "descricao": "Ativa o plano de energia 'Alto Desempenho' para máxima velocidade de CPU. Requer admin.",
+      "label": "Plano de energia Alto desempenho",
+      "descricao": "Ativa o plano de energia 'Alto desempenho'. Gasta mais energia. Precisa de administrador.",
       "categoria": "performance",
       "detect": "(powercfg /getactivescheme 2>&1) -match '8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c|e9a42b02-d5df-448d-aa00-03f14749eb61'",
       "apply": [
@@ -434,7 +434,7 @@
     {
       "id": "sysmain_off",
       "label": "Desativar SysMain (Superfetch)",
-      "descricao": "Para o serviço SysMain que pré-carrega apps na RAM. Recomendado para quem usa SSD. Requer admin.",
+      "descricao": "Para o serviço SysMain, que pré-carrega apps na memória. Em SSD a diferença costuma ser pequena. Precisa de administrador.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\SysMain' -Name Start -EA 0).Start -eq 4",
       "apply": [
@@ -447,7 +447,7 @@
     {
       "id": "hibernation_off",
       "label": "Desativar Hibernação",
-      "descricao": "Remove o arquivo hiberfil.sys, liberando espaço equivalente ao tamanho da RAM. Requer admin.",
+      "descricao": "Apaga o hiberfil.sys e libera no disco mais ou menos o tamanho da sua RAM. Precisa de administrador.",
       "categoria": "performance",
       "detect": "(Get-ItemProperty 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Power' -Name HibernateEnabled -EA 0).HibernateEnabled -eq 0",
       "apply": [
@@ -460,7 +460,7 @@
     {
       "id": "dark_mode",
       "label": "Modo Escuro do sistema",
-      "descricao": "Ativa o tema escuro para apps e para a própria interface do Windows.",
+      "descricao": "Ativa o tema escuro no Windows e nos apps.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize' -Name AppsUseLightTheme -EA 0).AppsUseLightTheme -eq 0",
       "apply": [
@@ -473,7 +473,7 @@
     {
       "id": "show_this_pc_desktop",
       "label": "Ícone 'Este PC' na área de trabalho",
-      "descricao": "Adiciona o ícone 'Este PC' (Meu Computador) diretamente na área de trabalho.",
+      "descricao": "Coloca o ícone 'Este PC' na área de trabalho.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\HideDesktopIcons\\NewStartPanel' -Name '{20D04FE0-3AEA-1069-A2D8-08002B30309D}' -EA 0).'{20D04FE0-3AEA-1069-A2D8-08002B30309D}' -eq 0",
       "apply": [
@@ -486,7 +486,7 @@
     {
       "id": "show_user_folder_desktop",
       "label": "Pasta pessoal na área de trabalho",
-      "descricao": "Adiciona a pasta pessoal do usuário (C:\\Usuários\\Nome) diretamente na área de trabalho.",
+      "descricao": "Coloca a sua pasta de usuário na área de trabalho.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\HideDesktopIcons\\NewStartPanel' -Name '{59031a47-3f72-44a7-89c5-5595fe6b30ee}' -EA 0).'{59031a47-3f72-44a7-89c5-5595fe6b30ee}' -eq 0",
       "apply": [
@@ -499,7 +499,7 @@
     {
       "id": "numlock_on",
       "label": "NumLock ligado ao iniciar",
-      "descricao": "Ativa o NumLock automaticamente ao ligar o computador e fazer login.",
+      "descricao": "Deixa o NumLock ligado ao entrar no Windows.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Control Panel\\Keyboard' -Name InitialKeyboardIndicators -EA 0).InitialKeyboardIndicators -eq '2'",
       "apply": [
@@ -511,8 +511,8 @@
     },
     {
       "id": "sticky_keys_off",
-      "label": "Desativar atalho de Teclas de Aderência",
-      "descricao": "Remove o aviso irritante de Teclas de Aderência (Sticky Keys) ao pressionar Shift 5 vezes seguidas.",
+      "label": "Desativar atalho das Teclas de Aderência",
+      "descricao": "Para de abrir o aviso de Teclas de Aderência quando você aperta Shift cinco vezes.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Control Panel\\Accessibility\\StickyKeys' -Name Flags -EA 0).Flags -eq '506'",
       "apply": [
@@ -525,7 +525,7 @@
     {
       "id": "scroll_inactive_on",
       "label": "Rolar janelas inativas com o mouse",
-      "descricao": "Permite rolar o conteúdo de janelas sem precisar clicar nelas primeiro — basta passar o mouse.",
+      "descricao": "Rola qualquer janela só de passar o mouse por cima, sem clicar nela antes.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Control Panel\\Desktop' -Name MouseWheelRouting -EA 0).MouseWheelRouting -eq 2",
       "apply": [
@@ -538,7 +538,7 @@
     {
       "id": "disable_lockscreen",
       "label": "Desativar tela de bloqueio",
-      "descricao": "Pula a tela de bloqueio e vai direto para a tela de login ao ligar ou acordar o PC. Requer admin.",
+      "descricao": "Pula a tela de bloqueio e vai direto para o login. Precisa de administrador.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Personalization' -Name NoLockScreen -EA 0).NoLockScreen -eq 1",
       "apply": [
@@ -551,7 +551,7 @@
     {
       "id": "snap_assist_off",
       "label": "Desativar Assistente de Encaixe (Snap)",
-      "descricao": "Remove o assistente visual que aparece ao arrastar janelas para cantos/bordas da tela.",
+      "descricao": "Desliga as sugestões de layout que aparecem ao arrastar janelas para as bordas da tela.",
       "categoria": "interface",
       "detect": "(Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced' -Name SnapAssist -EA 0).SnapAssist -eq 0",
       "apply": [
@@ -564,7 +564,7 @@
     {
       "id": "context_menu_classic",
       "label": "Menu de contexto clássico (Win 10)",
-      "descricao": "Ativa o menu de contexto completo do botão direito estilo Windows 10. Requer reiniciar o Explorer.",
+      "descricao": "Volta o menu do botão direito completo, como no Windows 10. O Explorer é reiniciado.",
       "categoria": "interface",
       "detect": "Test-Path 'HKCU:\\Software\\Classes\\CLSID\\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\\InprocServer32'",
       "apply": [

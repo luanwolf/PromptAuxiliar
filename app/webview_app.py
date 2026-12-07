@@ -58,7 +58,7 @@ def iniciar_webview() -> None:
         width=1180,
         height=760,
         min_size=(940, 640),
-        background_color="#0c0f14",
+        background_color="#202020",
         text_select=True,
     )
 

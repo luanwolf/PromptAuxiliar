@@ -15,7 +15,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Assistência remota Microsoft.",
       "padrao": true,
-      "descricao_detalhada": "App de assistencia remota da Microsoft integrado ao Windows. Permite que outra pessoa veja ou controle sua tela temporariamente para suporte."
+      "descricao_detalhada": "Assistência Rápida: deixa outra pessoa ver ou controlar sua tela para ajudar."
     },
     {
       "id": "Microsoft.GetHelp_8wekyb3d8bbwe",
@@ -23,7 +23,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Suporte e ajuda Microsoft.",
       "padrao": true,
-      "descricao_detalhada": "Central de ajuda e suporte da Microsoft no Windows. Orienta solucao de problemas e contato com suporte oficial."
+      "descricao_detalhada": "App de ajuda da Microsoft para resolver problemas e falar com o suporte."
     },
     {
       "id": "Microsoft.Getstarted_8wekyb3d8bbwe",
@@ -31,7 +31,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Dicas e novidades do Windows.",
       "padrao": true,
-      "descricao_detalhada": "App Dicas do Windows com tutoriais e novidades do sistema. Apresenta recursos novos e atalhos apos atualizacoes."
+      "descricao_detalhada": "App Dicas do Windows. Mostra novidades e atalhos depois das atualizações."
     },
     {
       "id": "Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe",
@@ -39,7 +39,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Hub do Microsoft 365.",
       "padrao": true,
-      "descricao_detalhada": "Hub que centraliza acesso ao Microsoft 365 e apps Office. Abre documentos recentes e atalhos para Word, Excel e servicos na nuvem."
+      "descricao_detalhada": "Atalho para o Microsoft 365. Abre documentos recentes e o Word, Excel e outros apps do Office."
     },
     {
       "id": "Microsoft.OutlookForWindows_8wekyb3d8bbwe",
@@ -47,7 +47,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Cliente Outlook Mail.",
       "padrao": true,
-      "descricao_detalhada": "Cliente de e-mail Outlook moderno para Windows. Gerencia contas Microsoft e outros provedores com calendario integrado."
+      "descricao_detalhada": "Novo Outlook para Windows, com e-mail e calendário de contas Microsoft e de outros provedores."
     },
     {
       "id": "microsoft.windowscommunicationsapps_8wekyb3d8bbwe",
@@ -55,7 +55,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Apps de e-mail e agenda (legado).",
       "padrao": true,
-      "descricao_detalhada": "Pacote legado Mail e Calendario do Windows. Apps UWP para ler e-mail e agendar compromissos antes do Outlook unificado."
+      "descricao_detalhada": "Apps Email e Calendário antigos do Windows, substituídos pelo novo Outlook."
     },
     {
       "id": "Microsoft.People_8wekyb3d8bbwe",
@@ -63,15 +63,15 @@
       "categoria": "Apps Microsoft",
       "descricao": "Contatos Microsoft.",
       "padrao": true,
-      "descricao_detalhada": "Agenda de contatos da conta Microsoft. Sincroniza pessoas do Outlook, Skype e servicos vinculados."
+      "descricao_detalhada": "Contatos da conta Microsoft, sincronizados com o Outlook."
     },
     {
       "id": "Microsoft.YourPhone_8wekyb3d8bbwe",
       "nome": "Phone Link",
       "categoria": "Apps Microsoft",
-      "descricao": "Vincular smartphone (não remove em todas as builds).",
+      "descricao": "Liga o celular ao PC. Em algumas versões não sai.",
       "padrao": false,
-      "descricao_detalhada": "Phone Link conecta smartphone Android ou iPhone ao PC. Exibe notificacoes, mensagens e arquivos do celular na area de trabalho."
+      "descricao_detalhada": "Vincular ao Celular (Phone Link). Mostra notificações, mensagens e fotos do celular no PC."
     },
     {
       "id": "Microsoft.Todos_8wekyb3d8bbwe",
@@ -79,7 +79,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Lista de tarefas.",
       "padrao": false,
-      "descricao_detalhada": "Lista de tarefas Microsoft To Do. Organiza lembretes diarios com sincronizacao na conta Microsoft."
+      "descricao_detalhada": "Microsoft To Do, lista de tarefas sincronizada com a conta Microsoft."
     },
     {
       "id": "Microsoft.PowerAutomateDesktop_8wekyb3d8bbwe",
@@ -87,7 +87,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Automação desktop (Power Automate).",
       "padrao": true,
-      "descricao_detalhada": "Automacao de tarefas repetitivas no desktop (RPA). Grava cliques e fluxos para integrar apps sem programar do zero."
+      "descricao_detalhada": "Automatiza tarefas repetitivas no PC gravando cliques e passos, sem precisar programar."
     },
     {
       "id": "Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe",
@@ -95,7 +95,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Enviar feedback ao Windows.",
       "padrao": true,
-      "descricao_detalhada": "Envia feedback e relatos de bugs ao time do Windows. Usuarios insiders e publico podem votar em sugestoes."
+      "descricao_detalhada": "Envia sugestões e relatos de bugs para a Microsoft."
     },
     {
       "id": "Microsoft.WindowsMaps_8wekyb3d8bbwe",
@@ -103,7 +103,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "App de mapas.",
       "padrao": true,
-      "descricao_detalhada": "App de mapas e navegacao da Microsoft. Rotas, busca de lugares e mapas offline com dados Bing."
+      "descricao_detalhada": "Mapas do Windows, com rotas, busca de lugares e mapas offline."
     },
     {
       "id": "Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe",
@@ -111,7 +111,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Gravação de áudio simples.",
       "padrao": true,
-      "descricao_detalhada": "Gravador de audio simples do Windows. Captura voz e sons pelo microfone em arquivos basicos."
+      "descricao_detalhada": "Gravador de som simples, que grava pelo microfone."
     },
     {
       "id": "Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe",
@@ -119,7 +119,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Notas adesivas.",
       "padrao": false,
-      "descricao_detalhada": "Notas adesivas digitais na area de trabalho. Sincroniza lembretes coloridos com a conta Microsoft."
+      "descricao_detalhada": "Notas autoadesivas na área de trabalho, sincronizadas com a conta Microsoft."
     },
     {
       "id": "Microsoft.DevHome",
@@ -127,7 +127,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Painel para desenvolvedores (Win11).",
       "padrao": true,
-      "descricao_detalhada": "Painel para desenvolvedores no Windows 11. Configura ambiente, repositorios GitHub e ferramentas de codigo em um lugar."
+      "descricao_detalhada": "Painel para desenvolvedores do Windows 11. Configura o ambiente e liga repositórios do GitHub."
     },
     {
       "id": "Microsoft.BingNews_8wekyb3d8bbwe",
@@ -135,7 +135,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Notícias Bing / MSN.",
       "padrao": true,
-      "descricao_detalhada": "Feed de noticias Bing e MSN no Windows. Exibe manchetes, categorias e widgets de noticias personalizados."
+      "descricao_detalhada": "Notícias do Bing e MSN, também usadas nos widgets do Windows."
     },
     {
       "id": "Microsoft.BingWeather_8wekyb3d8bbwe",
@@ -143,7 +143,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Previsão do tempo.",
       "padrao": true,
-      "descricao_detalhada": "Previsao do tempo com dados Bing. Mostra temperatura, chuva e alertas na sua localizacao."
+      "descricao_detalhada": "App de previsão do tempo da Microsoft, com dados do Bing."
     },
     {
       "id": "Microsoft.549981C3F5F10_8wekyb3d8bbwe",
@@ -151,7 +151,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Assistente Cortana (onde ainda existir).",
       "padrao": true,
-      "descricao_detalhada": "Assistente virtual Cortana onde ainda disponivel. Comandos de voz, lembretes e busca integrada a conta Microsoft."
+      "descricao_detalhada": "Cortana, a assistente de voz da Microsoft. Só existe em versões onde ainda não foi removida."
     },
     {
       "id": "WindowsCamera_8wekyb3d8bbwe",
@@ -159,7 +159,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "App de câmera.",
       "padrao": false,
-      "descricao_detalhada": "App de camera padrao do Windows. Fotos, video e ajustes basicos para webcam integrada ou USB."
+      "descricao_detalhada": "App Câmera do Windows, para fotos e vídeos pela webcam."
     },
     {
       "id": "Microsoft.WindowsAlarms_8wekyb3d8bbwe",
@@ -167,23 +167,23 @@
       "categoria": "Apps Microsoft",
       "descricao": "Alarmes, timer e relógio.",
       "padrao": false,
-      "descricao_detalhada": "Alarmes, timer e relogio mundial do Windows. Desperta, cronometra tarefas e exibe fusos horarios."
+      "descricao_detalhada": "Alarmes, timer, cronômetro e relógio mundial do Windows."
     },
     {
       "id": "Microsoft.WindowsCalculator_8wekyb3d8bbwe",
       "nome": "Calculadora",
       "categoria": "Apps Microsoft",
-      "descricao": "Calculadora UWP (reinstale via winget se precisar).",
+      "descricao": "Calculadora. Dá para reinstalar pelo Winget.",
       "padrao": false,
-      "descricao_detalhada": "Calculadora UWP do Windows com modos padrao, cientifico e conversao de unidades. Substitui a calculadora classica em versoes recentes."
+      "descricao_detalhada": "Calculadora do Windows, com modos padrão, científico e conversão de unidades."
     },
     {
       "id": "Microsoft.ScreenSketch_8wekyb3d8bbwe",
       "nome": "Snipping Tool (UWP)",
       "categoria": "Apps Microsoft",
-      "descricao": "Captura de tela / Recorte.",
+      "descricao": "Ferramenta de Captura (recortes de tela).",
       "padrao": false,
-      "descricao_detalhada": "Ferramenta de recorte e anotacao de tela (Snipping Tool moderno). Captura regiao, janela ou tela inteira com desenho."
+      "descricao_detalhada": "Ferramenta de Captura do Windows. Recorta uma área, janela ou a tela toda e permite anotar."
     },
     {
       "id": "Microsoft.Windows.Photos_8wekyb3d8bbwe",
@@ -191,7 +191,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Visualizador de fotos Microsoft.",
       "padrao": false,
-      "descricao_detalhada": "Visualizador e organizador de fotos da Microsoft. Albums, edicao basica e reproducao de video na biblioteca."
+      "descricao_detalhada": "App Fotos do Windows. Abre imagens e vídeos, organiza álbuns e faz edições simples."
     },
     {
       "id": "Microsoft.Whiteboard_8wekyb3d8bbwe",
@@ -199,7 +199,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Quadro branco colaborativo.",
       "padrao": true,
-      "descricao_detalhada": "Quadro branco digital colaborativo. Desenho livre e notas compartilhadas em reunioes Teams ou solo."
+      "descricao_detalhada": "Quadro branco digital para desenhar e anotar, sozinho ou em reuniões do Teams."
     },
     {
       "id": "Microsoft.Office.OneNote_8wekyb3d8bbwe",
@@ -207,7 +207,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "OneNote da Microsoft Store.",
       "padrao": true,
-      "descricao_detalhada": "Versao UWP do OneNote para notas estruturadas. Cadernos, secoes e sincronizacao com Microsoft 365."
+      "descricao_detalhada": "OneNote da Microsoft Store, para notas organizadas em cadernos e seções."
     },
     {
       "id": "Microsoft.MixedReality.Portal_8wekyb3d8bbwe",
@@ -215,7 +215,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Portal de realidade mista.",
       "padrao": true,
-      "descricao_detalhada": "Portal para headsets de realidade mista Windows. Configura dispositivos VR/AR compatíveis com Mixed Reality."
+      "descricao_detalhada": "Configura óculos de realidade mista do Windows. Sem o headset, não tem uso."
     },
     {
       "id": "Microsoft.Print3D_8wekyb3d8bbwe",
@@ -223,7 +223,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Impressão 3D.",
       "padrao": true,
-      "descricao_detalhada": "App para preparar e enviar modelos 3D a impressoras. Visualiza e ajusta objetos antes da impressao."
+      "descricao_detalhada": "Prepara modelos 3D para enviar à impressora 3D."
     },
     {
       "id": "Microsoft.Microsoft3DViewer_8wekyb3d8bbwe",
@@ -231,7 +231,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Visualizador de modelos 3D.",
       "padrao": true,
-      "descricao_detalhada": "Visualizador de modelos 3D no Windows. Abre arquivos GLB, OBJ e outros formatos com rotacao e iluminacao."
+      "descricao_detalhada": "Abre modelos 3D (GLB, OBJ e outros) para girar e ver de todos os ângulos."
     },
     {
       "id": "9NBLGGH42THS",
@@ -239,7 +239,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Visualizador 3D (ID legado da Store).",
       "padrao": true,
-      "descricao_detalhada": "Visualizador 3D legado da Microsoft Store. Exibe modelos tridimensionais em versoes antigas do Windows 10."
+      "descricao_detalhada": "Visualizador 3D antigo da Microsoft Store. Só aparece em versões mais antigas do Windows 10."
     },
     {
       "id": "9NBLGGH5FV99",
@@ -247,15 +247,15 @@
       "categoria": "Apps Microsoft",
       "descricao": "Editor Paint 3D.",
       "padrao": true,
-      "descricao_detalhada": "Paint 3D para editar modelos e desenhos com camadas 3D. Ferramenta criativa descontinuada mas ainda presente em algumas instalacoes."
+      "descricao_detalhada": "Paint 3D, para desenhar e editar modelos 3D. Foi descontinuado, mas ainda vem em algumas instalações."
     },
     {
       "id": "Microsoft.Wallet_8wekyb3d8bbwe",
       "nome": "Microsoft Pay / Wallet",
       "categoria": "Apps Microsoft",
-      "descricao": "Carteira digital (descontinuado).",
+      "descricao": "Carteira digital descontinuada.",
       "padrao": true,
-      "descricao_detalhada": "Carteira digital Microsoft Pay, em grande parte descontinuada. Guardava cartoes para pagamento por aproximacao onde suportado."
+      "descricao_detalhada": "Carteira digital da Microsoft, já descontinuada. Não faz falta."
     },
     {
       "id": "MicrosoftCorporationII.MicrosoftFamily_8wekyb3d8bbwe",
@@ -263,7 +263,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Segurança familiar.",
       "padrao": true,
-      "descricao_detalhada": "Gerenciamento de conta familiar Microsoft. Controles parentais, tempo de tela e localizacao de membros."
+      "descricao_detalhada": "Microsoft Family: controle parental, tempo de tela e localização da família."
     },
     {
       "id": "Microsoft.OneConnect_8wekyb3d8bbwe",
@@ -271,7 +271,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Planos móveis / dados celular.",
       "padrao": true,
-      "descricao_detalhada": "App Mobile Plans para dados celulares e eSIM no Windows. Ativa planos de operadoras em dispositivos compativeis."
+      "descricao_detalhada": "Mobile Plans: contrata dados móveis e eSIM em aparelhos compatíveis."
     },
     {
       "id": "Microsoft.Messaging_8wekyb3d8bbwe",
@@ -279,7 +279,7 @@
       "categoria": "Apps Microsoft",
       "descricao": "Mensagens SMS (onde disponível).",
       "padrao": true,
-      "descricao_detalhada": "App de mensagens SMS no Windows quando vinculado a operadora. Envia e recebe textos do PC em hardware suportado."
+      "descricao_detalhada": "App de SMS do Windows, para aparelhos com chip de operadora."
     },
     {
       "id": "Microsoft.GamingApp_8wekyb3d8bbwe",
@@ -287,7 +287,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "App Xbox / PC Game Pass.",
       "padrao": true,
-      "descricao_detalhada": "App Xbox no Windows com biblioteca, Game Pass e social. Instala jogos da Microsoft e gerencia capturas e amigos."
+      "descricao_detalhada": "App Xbox para PC. Dá acesso ao Game Pass, à biblioteca de jogos e aos amigos."
     },
     {
       "id": "Microsoft.XboxApp_8wekyb3d8bbwe",
@@ -295,7 +295,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "App Xbox legado.",
       "padrao": true,
-      "descricao_detalhada": "Xbox Console Companion, cliente legado da Microsoft. Biblioteca, streaming e mensagens para contas Xbox mais antigas."
+      "descricao_detalhada": "Xbox Console Companion, o app antigo do Xbox, já substituído pelo app Xbox atual."
     },
     {
       "id": "Microsoft.XboxGamingOverlay_8wekyb3d8bbwe",
@@ -303,7 +303,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "Overlay de jogos (Win+G).",
       "padrao": false,
-      "descricao_detalhada": "Xbox Game Bar abre com Win+G durante jogos. Grava clipes, monitora desempenho, chat e widgets sobre o jogo."
+      "descricao_detalhada": "Xbox Game Bar, que abre com Win+G. Grava clipes, mostra desempenho e tem chat por cima do jogo."
     },
     {
       "id": "Microsoft.Xbox.TCUI_8wekyb3d8bbwe",
@@ -311,7 +311,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "Componente de interface Xbox.",
       "padrao": false,
-      "descricao_detalhada": "Componente de interface do ecossistema Xbox no Windows. Suporte interno para overlays e experiencias de conta."
+      "descricao_detalhada": "Componente interno do Xbox no Windows, usado por telas de conta e amigos."
     },
     {
       "id": "Microsoft.XboxSpeechToTextOverlay_8wekyb3d8bbwe",
@@ -319,7 +319,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "Overlay de voz para jogos.",
       "padrao": true,
-      "descricao_detalhada": "Overlay de conversao de fala em texto para jogos Xbox. Acessibilidade e comandos de voz em titulos compatíveis."
+      "descricao_detalhada": "Converte fala em texto no chat de jogos Xbox (acessibilidade)."
     },
     {
       "id": "Microsoft.XboxIdentityProvider_8wekyb3d8bbwe",
@@ -327,7 +327,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "Login/conta Xbox.",
       "padrao": false,
-      "descricao_detalhada": "Provedor de identidade para login em conta Xbox e jogos da Store. Necessario para autenticacao em muitos titulos."
+      "descricao_detalhada": "Faz login na conta Xbox. Muitos jogos da Store não abrem sem ele."
     },
     {
       "id": "Microsoft.XboxGameOverlay_8wekyb3d8bbwe",
@@ -335,7 +335,7 @@
       "categoria": "Xbox e gaming",
       "descricao": "Overlay de jogos Xbox.",
       "padrao": true,
-      "descricao_detalhada": "Overlay de jogos da plataforma Xbox. Exibe notificacoes e elementos sociais durante partidas."
+      "descricao_detalhada": "Overlay do Xbox que mostra notificações e recursos sociais durante os jogos."
     },
     {
       "id": "Clipchamp.Clipchamp_yxz26nhyzhsrt",
@@ -343,7 +343,7 @@
       "categoria": "Entretenimento e mídia",
       "descricao": "Editor de vídeo.",
       "padrao": true,
-      "descricao_detalhada": "Editor de video da Microsoft integrado ao Windows. Cortes, textos e exportacao na nuvem para redes sociais."
+      "descricao_detalhada": "Editor de vídeo da Microsoft que vem com o Windows. Faz cortes, textos e exporta para redes sociais."
     },
     {
       "id": "Microsoft.ZuneVideo_8wekyb3d8bbwe",
@@ -351,7 +351,7 @@
       "categoria": "Entretenimento e mídia",
       "descricao": "Loja de vídeo Microsoft.",
       "padrao": true,
-      "descricao_detalhada": "App Filmes e TV para comprar e alugar videos na Microsoft Store. Reproduz conteudo DRM da loja de video."
+      "descricao_detalhada": "Filmes e TV. Toca vídeos e o conteúdo comprado na Microsoft Store."
     },
     {
       "id": "Microsoft.ZuneMusic_8wekyb3d8bbwe",
@@ -359,7 +359,7 @@
       "categoria": "Entretenimento e mídia",
       "descricao": "Player de música legado.",
       "padrao": true,
-      "descricao_detalhada": "Groove Music, player legado de musica local e streaming Microsoft. Organiza biblioteca MP3 no PC."
+      "descricao_detalhada": "Groove Música (hoje Media Player). Toca as músicas guardadas no PC."
     },
     {
       "id": "Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe",
@@ -367,7 +367,7 @@
       "categoria": "Entretenimento e mídia",
       "descricao": "Jogos de paciência Microsoft.",
       "padrao": true,
-      "descricao_detalhada": "Colecao de jogos de paciencia e cartas da Microsoft. Klondike, Spider e outros com placares online opcionais."
+      "descricao_detalhada": "Jogos de paciência da Microsoft: Klondike, Spider, FreeCell e outros."
     },
     {
       "id": "Microsoft.Teams",
@@ -375,7 +375,7 @@
       "categoria": "Comunicação",
       "descricao": "Teams instalado via winget/desktop.",
       "padrao": false,
-      "descricao_detalhada": "Plataforma de chat, chamadas e reunioes da Microsoft. Usada em empresas com Microsoft 365 para colaboracao e compartilhamento de arquivos."
+      "descricao_detalhada": "Chat, chamadas e reuniões da Microsoft, muito usado em empresas com Microsoft 365."
     },
     {
       "id": "MicrosoftTeams_8wekyb3d8bbwe",
@@ -383,7 +383,7 @@
       "categoria": "Comunicação",
       "descricao": "Teams pré-instalado (app consumo).",
       "padrao": true,
-      "descricao_detalhada": "Versao consumo do Teams pre-instalada no Windows. Chat pessoal e reunioes leves distinta do Teams corporativo."
+      "descricao_detalhada": "Teams pessoal que vem instalado no Windows 11. É diferente do Teams usado em empresas."
     },
     {
       "id": "Microsoft.SkypeApp_kzf8qxf38zg5c",
@@ -391,7 +391,7 @@
       "categoria": "Comunicação",
       "descricao": "Skype (se instalado).",
       "padrao": true,
-      "descricao_detalhada": "App Skype da Microsoft Store no Windows. Chamadas, video e mensagens com contas Skype e Microsoft."
+      "descricao_detalhada": "Skype da Microsoft Store, para chamadas e mensagens."
     },
     {
       "id": "Microsoft.BingFinance_8wekyb3d8bbwe",
@@ -399,7 +399,7 @@
       "categoria": "Windows 10 (legado)",
       "descricao": "App de finanças (Win10).",
       "padrao": true,
-      "descricao_detalhada": "App de noticias e cotacoes financeiras Bing no Windows 10. Acompanha mercado e carteiras em feed dedicado."
+      "descricao_detalhada": "App de notícias e cotações do Bing no Windows 10."
     },
     {
       "id": "Microsoft.BingSports_8wekyb3d8bbwe",
@@ -407,7 +407,7 @@
       "categoria": "Windows 10 (legado)",
       "descricao": "Notícias esportivas (Win10).",
       "padrao": true,
-      "descricao_detalhada": "Noticias esportivas e placares via Bing. Focado em ligas e times favoritos em instalacoes Windows 10."
+      "descricao_detalhada": "Notícias e placares esportivos do Bing no Windows 10."
     },
     {
       "id": "Microsoft.BingHealthAndFitness_8wekyb3d8bbwe",
@@ -415,7 +415,7 @@
       "categoria": "Windows 10 (legado)",
       "descricao": "Saúde e fitness (Win10).",
       "padrao": true,
-      "descricao_detalhada": "App de saude e fitness Bing legado. Artigos, dietas e acompanhamento basico de atividade no Win10."
+      "descricao_detalhada": "App de saúde e exercícios do Bing no Windows 10. Já descontinuado."
     },
     {
       "id": "Microsoft.BingFoodAndDrink_8wekyb3d8bbwe",
@@ -423,7 +423,7 @@
       "categoria": "Windows 10 (legado)",
       "descricao": "Receitas e bebidas (Win10).",
       "padrao": true,
-      "descricao_detalhada": "Receitas e bebidas no ecossistema Bing para Windows 10. Busca culinaria e listas de ingredientes."
+      "descricao_detalhada": "App de receitas do Bing no Windows 10."
     },
     {
       "id": "Microsoft.BingTravel_8wekyb3d8bbwe",
@@ -431,7 +431,7 @@
       "categoria": "Windows 10 (legado)",
       "descricao": "Viagens (Win10).",
       "padrao": true,
-      "descricao_detalhada": "Inspiracao e informacoes de viagem via Bing. Destinos e dicas em app UWP de geracoes anteriores."
+      "descricao_detalhada": "Dicas de viagem do Bing, de versões antigas do Windows."
     },
     {
       "id": "disney+",
@@ -439,23 +439,23 @@
       "categoria": "Pré-instalados (loja)",
       "descricao": "Streaming Disney (OEM/loja).",
       "padrao": true,
-      "descricao_detalhada": "Aplicativo de streaming Disney+ para filmes e series Marvel, Star Wars e Pixar. Instalado por OEM ou loja em alguns PCs."
+      "descricao_detalhada": "App do Disney+. Vem instalado em alguns PCs pela fabricante."
     },
     {
       "id": "Microsoft.OneDrive",
       "nome": "OneDrive",
       "categoria": "Revisar antes de remover",
-      "descricao": "Sync na nuvem — pode ser integrado ao Windows.",
+      "descricao": "Nuvem da Microsoft, integrada às pastas do Windows.",
       "padrao": false,
-      "descricao_detalhada": "Servico de armazenamento e sincronizacao de arquivos na nuvem da Microsoft. Integra pastas do Windows e backup de documentos. Remover do sistema desativa essa sincronizacao integrada e pode afetar backups automaticos."
+      "descricao_detalhada": "Nuvem da Microsoft, integrada às pastas do Windows. Se remover, a sincronização e o backup automático param."
     },
     {
       "id": "Microsoft.Edge",
       "nome": "Microsoft Edge",
       "categoria": "Revisar antes de remover",
-      "descricao": "Navegador padrão — remoção avançada.",
+      "descricao": "Navegador padrão. Remover pode quebrar o WebView2.",
       "padrao": false,
-      "descricao_detalhada": "Navegador padrao da Microsoft baseado em Chromium. Integra perfis, colecao, leitura em voz alta e recursos de produtividade. Remover do sistema pode afetar WebView2 e apps que dependem do motor do Edge."
+      "descricao_detalhada": "Navegador padrão do Windows, baseado no Chromium. Removê-lo pode quebrar o WebView2 e programas que dependem dele, inclusive este."
     },
     {
       "id": "Microsoft.MicrosoftEdge.Stable",
@@ -463,15 +463,15 @@
       "categoria": "Revisar antes de remover",
       "descricao": "ID alternativo do Edge.",
       "padrao": false,
-      "descricao_detalhada": "Identificador alternativo do navegador Microsoft Edge. Mesmo motor Chromium usado como navegador padrao. Remover pode afetar WebView2 e aplicativos que embutem o Edge."
+      "descricao_detalhada": "Outro identificador do Microsoft Edge. Removê-lo pode quebrar o WebView2 e programas que dependem dele."
     },
     {
       "id": "Microsoft.WindowsStore_8wekyb3d8bbwe",
       "nome": "Microsoft Store",
       "categoria": "Revisar antes de remover",
-      "descricao": "Loja de apps — não recomendado remover.",
+      "descricao": "Loja de apps. Não é recomendado remover.",
       "padrao": false,
-      "descricao_detalhada": "Microsoft Store, loja oficial de apps e jogos UWP no Windows. Instala atualizacoes de muitos apps do sistema. Remover impede novas instalacoes e atualizacoes pela loja."
+      "descricao_detalhada": "Microsoft Store. Além de instalar apps, atualiza vários apps do próprio Windows. Sem ela, você não instala nem atualiza nada pela loja."
     }
   ]
 }

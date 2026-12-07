@@ -770,7 +770,7 @@
 
   async function runAction(acao) {
     if (state.busy) {
-      toast(str("scripts.aguarde_acao", "Aguarde — outra ação em execução."), "error");
+      toast(str("scripts.aguarde_acao", "Espere a ação atual terminar."), "error");
       return;
     }
 
@@ -899,7 +899,7 @@
       if (note) {
         note.textContent = str(
           "modais.ytdlp_sites.nota",
-          "Principais plataformas suportadas pelo yt-dlp — qualquer URL reconhecida funciona no download"
+          "Os sites mais usados. Qualquer link que o yt-dlp reconheça funciona."
         );
       }
       const filterIn = document.getElementById("ytdlp-sites-filter");
@@ -933,7 +933,7 @@
         outLbl.innerHTML = `${str("modais.util_imagem.nome_saida", "Nome do arquivo de saída")} <span class="util-label-optional">${str("modais.util_imagem.nome_opcional", "(opcional)")}</span>`;
       }
       const outIn = document.getElementById("util-imagem-outname");
-      if (outIn) outIn.placeholder = str("modais.util_imagem.nome_placeholder", "Ex.: MinhaFoto — sem extensão");
+      if (outIn) outIn.placeholder = str("modais.util_imagem.nome_placeholder", "Ex.: MinhaFoto (sem extensão)");
       ["util-imagem-browse-src", "util-imagem-browse-dest"].forEach((id) => {
         const b = document.getElementById(id);
         if (b) b.textContent = str("modais.util_download.procurar", "Procurar");

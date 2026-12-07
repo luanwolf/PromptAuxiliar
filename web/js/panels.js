@@ -350,7 +350,7 @@
         body: sFmt(
           "paineis.debloat.confirmar_corpo",
           { count: ids.length },
-          `Serão removidos ${ids.length} app(s) via Winget.\nAlguns são componentes do Windows — use com cautela.\n\nContinuar?`
+          `${ids.length} app(s) serão removidos pelo Winget.\nAlguns fazem parte do Windows, então revise a lista antes.\n\nContinuar?`
         ),
         danger: true,
       });

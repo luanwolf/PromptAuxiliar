@@ -1,23 +1,20 @@
 {
   "_schema": "Textos de interface do Prompt Auxiliar. Edite os valores em português; mantenha as chaves (IDs) inalteradas.",
-
   "app": {
     "nome": "Prompt Auxiliar",
-    "tagline": "Scripts .bat do Prompt Auxiliar",
+    "tagline": "Scripts de manutenção do Windows",
     "titulo_html": "Prompt Auxiliar"
   },
-
   "boot": {
     "preparando": "Preparando…",
     "conectando": "Conectando…",
     "preparando_pasta": "Preparando pasta de dados…",
     "carregando_acoes": "Carregando ações…",
     "pronto": "Pronto.",
-    "bridge_indisponivel": "Bridge Python indisponível.",
+    "bridge_indisponivel": "Não foi possível conectar ao Python.",
     "falha_iniciar": "Falha ao iniciar.",
     "ambiente_pronto": "Ambiente pronto."
   },
-
   "nav": {
     "scripts": "Scripts",
     "utilitarios": "Utilitários",
@@ -27,10 +24,9 @@
       "debloat": "Painel Debloat"
     }
   },
-
   "scripts": {
     "titulo": "Scripts",
-    "subtitulo": "{count} script(s) disponíveis",
+    "subtitulo": "{count} scripts disponíveis",
     "busca_placeholder": "Buscar scripts…",
     "executar": "Executar",
     "vazio_titulo": "Nenhum resultado",
@@ -43,10 +39,9 @@
     "acao_sensivel": "Ação sensível",
     "confirmar": "Confirmar",
     "confirmar_continuar": "{descricao}\n\nContinuar?",
-    "aguarde_acao": "Aguarde — outra ação em execução.",
+    "aguarde_acao": "Espere a ação atual terminar.",
     "acao_nao_encontrada": "Ação não encontrada: {id}"
   },
-
   "categorias": {
     "Instalação": {
       "slug": "instalacao",
@@ -74,11 +69,10 @@
       "descricao": "Downloads, conversão de imagens e ferramentas"
     }
   },
-
   "acoes": {
     "atualizar-programas": {
       "nome": "Atualizar programas",
-      "descricao": "Atualiza programas via Winget."
+      "descricao": "Atualiza os programas instalados pelo Winget."
     },
     "instalar-software": {
       "nome": "Instalar da pasta Software",
@@ -86,7 +80,7 @@
     },
     "instalar-vcredist-aio": {
       "nome": "Visual C++ Runtimes (All-in-One)",
-      "descricao": "Instala o pacote AIO de Visual C++ Redistributables (abbodi1406) via Winget."
+      "descricao": "Instala todos os Visual C++ Redistributables de uma vez (pacote do abbodi1406)."
     },
     "limpeza-temporarios": {
       "nome": "Limpeza de temporários",
@@ -98,7 +92,7 @@
     },
     "limpeza-malware": {
       "nome": "Limpeza MRT (malware)",
-      "descricao": "Executa a Ferramenta MRT."
+      "descricao": "Roda a Ferramenta de Remoção de Software Mal-Intencionado da Microsoft."
     },
     "limpeza-profunda": {
       "nome": "Limpeza profunda do Windows",
@@ -106,35 +100,35 @@
     },
     "aplicar-registro": {
       "nome": "Aplicar ajustes de registro",
-      "descricao": "Aplica .reg da pasta registros."
+      "descricao": "Aplica os arquivos .reg da pasta registros."
     },
     "utilitario-externo": {
       "nome": "Utilitário Windows (externo)",
-      "descricao": "WinUtil Chris Titus (terceiros)."
+      "descricao": "Abre o WinUtil, do Chris Titus. É uma ferramenta de terceiros."
     },
     "ativar-office-kms": {
       "nome": "Ativar Office (KMS)",
-      "descricao": "Ativação Office — use por sua conta e risco."
+      "descricao": "Ativa o Office por KMS. Use por sua conta e risco."
     },
     "ativar-windows-kms": {
       "nome": "Ativar Windows (KMS)",
-      "descricao": "Ativação Windows — use por sua conta e risco."
+      "descricao": "Ativa o Windows por KMS. Use por sua conta e risco."
     },
     "ativar-windows-slmgr": {
       "nome": "Ativar Windows (slmgr)",
-      "descricao": "slmgr /ato."
+      "descricao": "Ativa o Windows com a chave já instalada (slmgr /ato)."
     },
     "criar-atalhos": {
       "nome": "Criar atalhos (GodMode e BIOS)",
-      "descricao": "GodMode e atalho reinício BIOS."
+      "descricao": "Cria o atalho GodMode e um atalho que reinicia direto na BIOS."
     },
     "gerenciar-inicializacao": {
       "nome": "Apps de inicialização",
-      "descricao": "Configurações de inicialização."
+      "descricao": "Abre a lista de apps que iniciam com o Windows."
     },
     "reparar-rede": {
       "nome": "Reparar conexão de rede",
-      "descricao": "IP, DNS, Winsock e TCP/IP."
+      "descricao": "Renova o IP, limpa o DNS e reseta o Winsock e o TCP/IP."
     },
     "baixar-ytdlp": {
       "nome": "Baixar com yt-dlp",
@@ -149,7 +143,6 @@
       "descricao": "Converte imagens entre JPEG, PNG, WebP, GIF, PDF, ICO e outros formatos."
     }
   },
-
   "utilitarios": {
     "titulo": "Utilitários",
     "subtitulo": "{count} ferramentas",
@@ -177,7 +170,6 @@
       }
     }
   },
-
   "paineis": {
     "comum": {
       "todas": "Todas",
@@ -190,7 +182,7 @@
       "vazio": "Nenhum item nesta categoria ou busca.",
       "tag_instalado": "Instalado",
       "selecione_item": "Selecione ao menos um item.",
-      "carregando_winget": "Lendo software instalado (winget list)…",
+      "carregando_winget": "Verificando o que já está instalado…",
       "subtitulo_instalados": "{subtitulo} · {count} instalado(s) no PC",
       "api_indisponivel": "API indisponível."
     },
@@ -200,41 +192,39 @@
       "executar": "Instalar selecionados"
     },
     "debloat": {
-      "titulo": "Debloat Windows 11",
-      "subtitulo": "Remova bloatware (Win10/11) — marque só o que existir no seu PC",
+      "titulo": "Debloat do Windows",
+      "subtitulo": "Remove apps que vêm com o Windows 10 e 11. Marque só o que estiver instalado",
       "executar": "Remover selecionados",
       "selecionar_instalados": "Selecionar instalados",
       "confirmar_titulo": "Confirmar Debloat",
-      "confirmar_corpo": "Serão removidos {count} app(s) via Winget.\nAlguns são componentes do Windows — use com cautela.\n\nContinuar?",
+      "confirmar_corpo": "{count} app(s) serão removidos pelo Winget.\nAlguns fazem parte do Windows, então revise a lista antes.\n\nContinuar?",
       "toast_instalados": "{count} app(s) instalado(s) selecionado(s) para remoção.",
-      "toast_nenhum_instalado": "Nenhum item do catálogo foi detectado como instalado (winget list)."
+      "toast_nenhum_instalado": "Nenhum app da lista está instalado neste PC."
     }
   },
-
   "tweaks": {
     "titulo": "Tweaks Windows",
-    "subtitulo": "Ajustes de configuração do sistema",
+    "subtitulo": "Ajustes rápidos do Windows",
     "marcar_todos": "Marcar todos",
     "desmarcar_todos": "Desmarcar todos",
     "detectar": "Detectar estado",
     "detectando": "Detectando…",
     "aplicar": "Aplicar selecionados",
-    "detectando_config": "Detectando configurações...",
+    "detectando_config": "Verificando as configurações atuais…",
     "chip_todos": "Todos",
     "badge_ativo": "Ativo",
     "badge_inativo": "Inativo",
-    "admin_title": "Requer privilégio de Administrador",
-    "restart_title": "Requer reinicialização do Windows",
+    "admin_title": "Precisa de administrador",
+    "restart_title": "Precisa reiniciar o Windows",
     "vazio_titulo": "Nenhum ajuste encontrado",
     "vazio_descricao": "Tente outra busca ou selecione outra categoria.",
     "selecionados": "{count} selecionado(s)",
     "selecionados_zero": "0 selecionados",
     "confirmar_titulo": "Aplicar ajustes",
-    "confirmar_corpo": "{count} ajuste(s) serão aplicados via PowerShell.",
-    "confirmar_admin": "\n\n🔒 Alguns requerem privilégio de Administrador (UAC será solicitado).",
-    "confirmar_restart": "\n\n↺ Alguns requerem reinicialização para ter efeito."
+    "confirmar_corpo": "{count} ajuste(s) serão aplicados.",
+    "confirmar_admin": "\n\nAlguns precisam de administrador, então o Windows vai pedir permissão.",
+    "confirmar_restart": "\n\nAlguns só fazem efeito depois de reiniciar."
   },
-
   "modais": {
     "confirmar": "Confirmar",
     "cancelar": "Cancelar",
@@ -260,7 +250,7 @@
     },
     "ytdlp_sites": {
       "titulo": "Sites suportados",
-      "nota": "Principais plataformas suportadas pelo yt-dlp — qualquer URL reconhecida funciona no download",
+      "nota": "Os sites mais usados. Qualquer link que o yt-dlp reconheça funciona.",
       "filtrar": "Filtrar sites…",
       "fechar": "Fechar",
       "carregando": "Carregando…",
@@ -274,61 +264,58 @@
       "converter_para": "Converter para",
       "formato_placeholder": "Escolha o formato de saída…",
       "formatos": {
-        "jpg": "JPEG (.jpg) — fotos, boa compressão",
-        "png": "PNG (.png) — transparência, sem perda",
-        "webp": "WebP (.webp) — web moderna, compacto",
-        "gif": "GIF (.gif) — animações (1º quadro se estático)",
-        "bmp": "BMP (.bmp) — bitmap sem compressão",
-        "tiff": "TIFF (.tiff) — arquivamento e impressão",
-        "pdf": "PDF (.pdf) — documento a partir da imagem",
-        "ico": "ICO (.ico) — ícone Windows",
-        "avif": "AVIF (.avif) — web eficiente"
+        "jpg": "JPEG (.jpg): fotos, boa compressão",
+        "png": "PNG (.png): sem perda, aceita transparência",
+        "webp": "WebP (.webp): leve, para sites",
+        "gif": "GIF (.gif): animações (1º quadro se for estática)",
+        "bmp": "BMP (.bmp): sem compressão",
+        "tiff": "TIFF (.tiff): arquivo e impressão",
+        "pdf": "PDF (.pdf): documento com a imagem",
+        "ico": "ICO (.ico): ícone do Windows",
+        "avif": "AVIF (.avif): leve, para sites"
       },
       "nome_saida": "Nome do arquivo de saída",
       "nome_opcional": "(opcional)",
-      "nome_placeholder": "Ex.: MinhaFoto — sem extensão",
+      "nome_placeholder": "Ex.: MinhaFoto (sem extensão)",
       "converter": "Converter",
-      "hint_origem": "Origem detectada: .{ext}. Formatos iguais ao original foram ocultados.",
+      "hint_origem": "O arquivo é .{ext}, então esse formato foi escondido da lista.",
       "hint_arquivo": "Arquivo final: {nome}.{ext}",
       "erro_campos": "Informe o arquivo, a pasta de destino e o formato.",
       "erro_nome": "Nome inválido. Evite \\ / : * ? \" < > | e não use extensão."
     },
     "welcome": {
       "titulo": "Bem-vindo",
-      "corpo": "Pasta {pasta} pronta. Use os scripts ou os painéis Winget/Debloat.",
+      "corpo": "A pasta {pasta} foi criada. É lá que ficam seus programas, registros e logs.",
       "comecar": "Começar"
     },
     "update": {
       "titulo": "Atualização disponível",
-      "corpo": "Versão instalada: v{local}\nNova versão: v{remote}\n\nO app será fechado e o PowerShell executará o instalador oficial.",
+      "corpo": "Versão instalada: v{local}\nNova versão: v{remote}\n\nO app vai fechar e o PowerShell vai instalar a versão nova.",
       "verificar_titulo": "Verificar atualização",
-      "verificar_atualizado": "Versão instalada: v{local}\nGitHub (main): v{remote}\n\nJá na versão mais recente.",
-      "verificar_simples": "Já na versão mais recente.",
+      "verificar_atualizado": "Versão instalada: v{local}\nGitHub (main): v{remote}\n\nVocê já está na versão mais recente.",
+      "verificar_simples": "Você já está na versão mais recente.",
       "erro": "Erro ao verificar atualização."
     },
     "uninstall": {
       "titulo": "Excluir Prompt Auxiliar",
-      "corpo": "Tem certeza? Esta ação é permanente e não pode ser desfeita.\n\nPastas que serão removidas:\n{lista}\n\nAtalhos na Área de Trabalho e Menu Iniciar também serão apagados.\n\nO aplicativo será fechado em seguida.",
+      "corpo": "Isso apaga o Prompt Auxiliar deste PC e não dá para desfazer.\n\nPastas que serão removidas:\n{lista}\n\nOs atalhos da Área de Trabalho e do Menu Iniciar também serão apagados, e o app vai fechar.",
       "erro_preview": "Não foi possível preparar a exclusão."
     }
   },
-
   "footer": {
     "verificar_atualizacao": "Verificar atualização",
     "atualizacao_disponivel": "Atualização disponível",
     "verificando": "Verificando…",
-    "pasta_dados": "Pasta de Dados / Logs",
+    "pasta_dados": "Pasta de dados e logs",
     "excluir_app": "Excluir Prompt Auxiliar",
     "creditos": "GitHub · Heyash",
-    "tooltip_atualizacao": "Verificar se há nova versão disponível",
+    "tooltip_atualizacao": "Procura uma versão nova no GitHub",
     "tooltip_pasta": "Abrir C:\\PromptAuxiliar (dados e logs)",
     "tooltip_excluir": "Remover o Prompt Auxiliar deste PC"
   },
-
   "busca": {
     "placeholder": "Buscar…"
   },
-
   "tema": {
     "modo_claro": "Usar modo claro",
     "modo_escuro": "Usar modo escuro",

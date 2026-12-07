@@ -15,12 +15,6 @@
   <link rel="stylesheet" href="css/app.css" />
 </head>
 <body>
-  <div class="bg-layer" aria-hidden="true">
-    <div class="orb orb-a"></div>
-    <div class="orb orb-b"></div>
-    <div class="grid-noise"></div>
-  </div>
-
   <section id="boot" class="boot" aria-live="polite">
     <div class="boot-card">
       <div class="boot-logo">
@@ -45,23 +39,13 @@
       </header>
       <nav id="nav-categories" class="nav"></nav>
       <footer class="sidebar-foot">
-        <button type="button" class="btn ghost sm" data-action="check-update" data-tooltip="Verificar se há nova versão disponível">
-          <svg class="btn-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
-            <path d="M10 3v8m0 0-3-3m3 3 3-3" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3 14v1a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" stroke-linecap="round"/>
-          </svg>
+        <button type="button" class="btn ghost sm" data-action="check-update" data-tooltip="Procura uma versão nova no GitHub">
           <span class="btn-label">Verificar atualização</span>
         </button>
         <button type="button" class="btn ghost sm" data-action="folder" data-tooltip="Abrir C:\PromptAuxiliar (dados e logs)">
-          <svg class="btn-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
-            <path d="M2 7a2 2 0 0 1 2-2h3.586a1 1 0 0 1 .707.293L9.5 6.5H16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Z" stroke-linejoin="round"/>
-          </svg>
-          Pasta de Dados / Logs
+          Pasta de dados e logs
         </button>
         <button type="button" class="btn ghost sm btn-danger-ghost" data-action="uninstall" data-tooltip="Remover o Prompt Auxiliar deste PC">
-          <svg class="btn-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
-            <path d="M4 6h12m-2 0V5a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v1m2 4v4m4-4v4M5 6l1 10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1l1-10" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
           Excluir Prompt Auxiliar
         </button>
         <a class="creditos" href="#" data-action="creditos">GitHub · Heyash</a>
@@ -72,7 +56,7 @@
       <header class="topbar">
         <div class="topbar-copy">
           <h2 id="page-title" class="page-title">Scripts</h2>
-          <p id="page-subtitle" class="page-subtitle">Scripts .bat do Prompt Auxiliar</p>
+          <p id="page-subtitle" class="page-subtitle">Scripts de manutenção do Windows</p>
         </div>
         <div class="topbar-actions">
           <button
@@ -210,7 +194,7 @@
   <dialog id="ytdlp-sites-modal" class="modal util-modal ytdlp-sites-modal">
     <div class="modal-card util-modal-card ytdlp-sites-card">
       <h3>Sites suportados</h3>
-      <p class="util-hint ytdlp-sites-note">Principais plataformas suportadas pelo yt-dlp — qualquer URL reconhecida funciona no download</p>
+      <p class="util-hint ytdlp-sites-note">Os sites mais usados. Qualquer link que o yt-dlp reconheça funciona.</p>
       <p id="ytdlp-sites-count" class="ytdlp-sites-count" aria-live="polite"></p>
       <input id="ytdlp-sites-filter" class="util-input hidden" type="search" placeholder="Filtrar sites…" autocomplete="off" />
       <div id="ytdlp-sites-loading" class="ytdlp-sites-loading">Carregando…</div>
@@ -240,19 +224,19 @@
         <label class="util-label" for="util-imagem-format">Converter para</label>
         <select id="util-imagem-format" class="util-input util-select" required>
           <option value="" disabled selected>Escolha o formato de saída…</option>
-          <option value="jpg">JPEG (.jpg) — fotos, boa compressão</option>
-          <option value="png">PNG (.png) — transparência, sem perda</option>
-          <option value="webp">WebP (.webp) — web moderna, compacto</option>
-          <option value="gif">GIF (.gif) — animações (1º quadro se estático)</option>
-          <option value="bmp">BMP (.bmp) — bitmap sem compressão</option>
-          <option value="tiff">TIFF (.tiff) — arquivamento e impressão</option>
-          <option value="pdf">PDF (.pdf) — documento a partir da imagem</option>
-          <option value="ico">ICO (.ico) — ícone Windows</option>
-          <option value="avif">AVIF (.avif) — web eficiente</option>
+          <option value="jpg">JPEG (.jpg): fotos, boa compressão</option>
+          <option value="png">PNG (.png): sem perda, aceita transparência</option>
+          <option value="webp">WebP (.webp): leve, para sites</option>
+          <option value="gif">GIF (.gif): animações (1º quadro se for estática)</option>
+          <option value="bmp">BMP (.bmp): sem compressão</option>
+          <option value="tiff">TIFF (.tiff): arquivo e impressão</option>
+          <option value="pdf">PDF (.pdf): documento com a imagem</option>
+          <option value="ico">ICO (.ico): ícone do Windows</option>
+          <option value="avif">AVIF (.avif): leve, para sites</option>
         </select>
 
         <label class="util-label" for="util-imagem-outname">Nome do arquivo de saída <span class="util-label-optional">(opcional)</span></label>
-        <input id="util-imagem-outname" class="util-input" type="text" placeholder="Ex.: MinhaFoto — sem extensão" autocomplete="off" />
+        <input id="util-imagem-outname" class="util-input" type="text" placeholder="Ex.: MinhaFoto (sem extensão)" autocomplete="off" />
         <p id="util-imagem-hint" class="util-hint hidden" aria-live="polite"></p>
       </div>
       <footer class="modal-foot">
@@ -265,7 +249,7 @@
   <dialog id="welcome" class="modal welcome">
     <form method="dialog" class="modal-card">
       <h3>Bem-vindo</h3>
-      <p class="modal-body">Pasta <code id="welcome-path">C:\PromptAuxiliar</code> pronta. Use os scripts ou os painéis Winget/Debloat.</p>
+      <p class="modal-body">A pasta <code id="welcome-path">C:\PromptAuxiliar</code> foi criada. É lá que ficam seus programas, registros e logs.</p>
       <footer class="modal-foot"><button type="submit" class="btn primary">Começar</button></footer>
     </form>
   </dialog>

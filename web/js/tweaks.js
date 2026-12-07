@@ -182,10 +182,10 @@
   function _metaHtml(tw) {
     let html = "";
     if (tw.requer_admin) {
-      html += `<span class="tweak-icon-admin" title="${s("tweaks.admin_title", "Requer privilégio de Administrador")}">🔒</span>`;
+      html += `<span class="tweak-icon-admin" title="${s("tweaks.admin_title", "Precisa de administrador")}">Admin</span>`;
     }
     if (tw.requer_reiniciar) {
-      html += `<span class="tweak-icon-restart" title="${s("tweaks.restart_title", "Requer reinicialização do Windows")}">↺</span>`;
+      html += `<span class="tweak-icon-restart" title="${s("tweaks.restart_title", "Precisa reiniciar o Windows")}">Reiniciar</span>`;
     }
     return html;
   }
@@ -301,8 +301,8 @@
           { count: ids.length },
           `${ids.length} ajuste(s) serão aplicados via PowerShell.`
         );
-        if (needsAdmin) body += s("tweaks.confirmar_admin", "\n\n🔒 Alguns requerem privilégio de Administrador (UAC será solicitado).");
-        if (needsRestart) body += s("tweaks.confirmar_restart", "\n\n↺ Alguns requerem reinicialização para ter efeito.");
+        if (needsAdmin) body += s("tweaks.confirmar_admin", "\n\nAlguns precisam de administrador, então o Windows vai pedir permissão.");
+        if (needsRestart) body += s("tweaks.confirmar_restart", "\n\nAlguns só fazem efeito depois de reiniciar.");
 
         const ok = await (window.appConfirm
           ? window.appConfirm({ title: s("tweaks.confirmar_titulo", "Aplicar ajustes"), body })

@@ -7,7 +7,7 @@
     <img alt="WebView2" src="https://img.shields.io/badge/WebView2-Edge-0078D4?style=flat-square&logo=microsoftedge&logoColor=white" />
     <img alt="Winget" src="https://img.shields.io/badge/Winget-pacotes-2EA043?style=flat-square&logo=windows&logoColor=white" />
     <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1+-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-    <img alt="Versão" src="https://img.shields.io/badge/versão-2.8.2-18B6A4?style=flat-square" />
+    <img alt="Versão" src="https://img.shields.io/badge/versão-2.9.0-0078D4?style=flat-square" />
   </p>
 </div>
 
@@ -278,6 +278,7 @@ win.ps1                 # instalador / atualizador one-liner
 
 | Versão | Destaques |
 |--------|-----------|
+| **2.9.0** | Interface no estilo Windows 11 (Fluent), temas claro e escuro; ícone novo (terminal com chave inglesa); textos da interface, dos catálogos e dos tweaks reescritos e com acentuação corrigida; menu lateral sem ícones; escala de fontes padronizada |
 | **2.8.2** | Corrige o bootstrap do IRM, prioriza o Python 3 mais recente e atualiza a interface para o estilo compacto ciano/verde do GoLiveBypass |
 | **2.8.1** | Fix **`irm \| iex`**: `install.ps1` sem BOM UTF-8 — evita erro `recomendado` ao interpretar comentário como comando |
 | **2.8.0** | Release **2.8**: `logo.svg` / `.ico` regenerados a partir de `logo.png`; instalador `irm` corrigido (`install.ps1` → arquivo temporário); fix `Concluir-Troca-Instalacao.ps1` no fluxo de update |
