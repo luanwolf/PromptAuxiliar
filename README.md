@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Prompt Auxiliar" width="520" />
 
   <p>
-    <a href="https://github.com/luanwolf/PromptAuxiliar/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/luanwolf/PromptAuxiliar?label=versão&color=0078D4&style=flat-square" /></a>
+    <a href="https://github.com/luanwolf/PromptAuxiliar/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/luanwolf/PromptAuxiliar?label=vers%C3%A3o&color=0078D4&style=flat-square" /></a>
     <img alt="Plataforma" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" />
     <img alt="Python" src="https://img.shields.io/badge/Python-pywebview-3776AB?style=flat-square&logo=python&logoColor=white" />
     <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1+-5391FE?style=flat-square&logo=powershell&logoColor=white" />
